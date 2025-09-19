@@ -1,0 +1,171 @@
+1. C언어 문자열·포인터 기본 연산  
+   - 표준 라이브러리 함수 역할 구분  
+     · strlen: ‘\0’을 제외한 길이 반환  
+     · strcpy: s2→s1 복사  
+     · strcat: 두 문자열 연결(Concatenate)  
+     · strcmp: 사전식 비교(0·양수·음수) – 연결 기능 아님  
+     · strrev: 문자열 역순 변환  
+   - 주소 연산과 배열·포인터  
+     · int형은 4 B만큼 주소가 증가하므로 a[0]이 10이면 a[2]는 18  
+     · *(p+2), p[2], a[2]는 동일 의미  
+   - 문자열 ↔ 수치 변환과 stdlib.h  
+     · atoi/atol/atof, strtol 등: 문자열을 정·실수로 변환  
+     · itoa, sprintf 등: 수치를 임의 진수·서식 문자열로 변환  
+   - 식별자 규칙: 예약어(else, short 등)는 변수명 불가  
+   관련 문제:  
+   - 2022년 04월, Question_id: 61  
+   - 2022년 04월, Question_id: 79  
+   - 2021년 08월, Question_id: 64  
+   - 2021년 05월, Question_id: 78  
+   - 2021년 03월, Question_id: 71  
+---  
+2. 증감 연산자 · 연산자 우선순위 핵심 원리  
+   - 후위형(i++) : 현재 값 사용 후 +1, 전위형(++i) : +1 후 사용  
+   - 대입(=)은 C·Java 모두 최하위 우선순위 → 오른쪽 표현식이 먼저 계산  
+   - 산술 *,/,%  >  +,-  >  관계  >  논리  >  대입 순으로 평가  
+   - 문자열 + 숫자(자바): 왼→오 결합이므로 "5"+3+4 → "534", "5"+(3+4) → "57"  
+   관련 문제:  
+   - 2022년 04월, Question_id: 62  
+   - 2022년 03월, Question_id: 62  
+   - 2021년 08월, Question_id: 66  
+   - 2021년 05월, Question_id: 63  
+   - 2021년 05월, Question_id: 70  
+   - 2021년 05월, Question_id: 77  
+   - 2021년 05월, Question_id: 71  
+   - 2021년 05월, Question_id: 72  
+   - 2021년 05월, Question_id: 73  
+   - 2021년 08월, Question_id: 63  
+---  
+3. Python 분기문·시퀀스 자료형  
+   - if … elif … else : elif는 ‘else if’ 단독 키워드  
+   - 시퀀스 유형  
+     · 리스트(list): 가변, []  
+     · 튜플(tuple): 불변, () – 다양한 타입을 순서 보존 저장  
+   - 반복·내포·슬라이싱은 시퀀스 반환 → 합계·필터링 문제에 자주 출제  
+   - 무한 루프 내 continue 사용 시 특정 문(예: ‘D’)이 실행되지 않아 출력 패턴(A,B,C 반복) 발생  
+   관련 문제:  
+   - 2022년 04월, Question_id: 65  
+   - 2022년 04월, Question_id: 70  
+   - 2021년 05월, Question_id: 64  
+   - 2021년 05월, Question_id: 77  
+   - 2021년 03월, Question_id: 79  
+---  
+4. Java 예외·메모리 관리 및 출력 규칙  
+   - Exception: 런타임 비정상 상황. 구문 오류는 컴파일 단계 → 예외 아님  
+   - Garbage Collector: 힙에서 더 이상 참조되지 않는 객체 자동 회수  
+   - for/while 반복·static 변수·문자열 결합 규칙(‘+’)은 출력 값 결정에 빈번히 출제  
+   - WAS(Tomcat, JEUS 등)는 JVM 위에서 실행되며, JVM 자체는 WAS가 아니다  
+   관련 문제:  
+   - 2022년 04월, Question_id: 71  
+   - 2022년 04월, Question_id: 72  
+   - 2022년 03월, Question_id: 66  
+   - 2021년 08월, Question_id: 65  
+   - 2021년 05월, Question_id: 67  
+   - 2021년 05월, Question_id: 70  
+   - 2021년 05월, Question_id: 73  
+   - 2021년 03월, Question_id: 80  
+---  
+5. TCP/IP 계층과 대표 프로토콜 기능  
+   - 네트워크 계층(IP): 비연결･Best-Effort, 헤더 Checksum(헤더만), Total Length(헤더 포함 16 bit)  
+   - 전송 계층  
+     · TCP: 연결형, 흐름·혼잡 제어, 전이중, 피그백 ACK  
+     · UDP: 비연결, 오류·순서·흐름제어 없음 → 빠름  
+   - 제어･보조 프로토콜  
+     · ICMP: IP 오류/제어 메시지  
+     · ARP: IP↔MAC 변환  
+   - 데이터링크/물리 계층 예시  
+     · CSMA/CD(802.3 유선), CSMA/CA(무선), HDLC·PPP·LLC  
+   - 라우팅: RIP(IGP, Bellman-Ford, 홉수 메트릭)  
+   관련 문제:  
+   - 2022년 04월, Question_id: 64  
+   - 2022년 04월, Question_id: 69  
+   - 2022년 04월, Question_id: 75  
+   - 2022년 03월, Question_id: 63  
+   - 2022년 03월, Question_id: 67  
+   - 2022년 04월, Question_id: 66  
+   - 2021년 08월, Question_id: 62  
+   - 2021년 05월, Question_id: 61  
+   - 2021년 05월, Question_id: 76  
+   - 2021년 03월, Question_id: 62  
+   - 2021년 03월, Question_id: 64  
+   - 2021년 03월, Question_id: 68  
+   - 2021년 03월, Question_id: 80  
+---  
+6. IPv4/IPv6 주소 체계와 서브넷팅  
+   - IPv4 클래스풀: A(1–126), B(128–191), C(192–223)  
+   - CIDR: /n 표기 → n bit 서브넷 마스크. 예) /27 → 255.255.255.224  
+   - FLSM 서브넷팅: 블록 크기 = 2^(host bits)  
+   - IPv6: 128 bit, 16 bit×8 콜론 구분 16진수. 기본 헤더 40 Byte, 브로드캐스트 제거(멀티/애니캐스트)  
+   관련 문제:  
+   - 2022년 03월, Question_id: 69  
+   - 2022년 03월, Question_id: 61  
+   - 2021년 08월, Question_id: 69  
+   - 2021년 08월, Question_id: 61  
+   - 2021년 08월, Question_id: 65  
+   - 2021년 05월, Question_id: 66  
+   - 2021년 03월, Question_id: 70  
+   - 2021년 03월, Question_id: 67  
+---  
+7. 가상기억장치: 페이지·교체·스레싱  
+   - Paging: 고정 크기 페이지, 내부 단편화 ↑/↓는 페이지 크기에 좌우  
+   - Segmentation: 가변 크기 세그먼트, 외부 단편화 발생  
+   - 교체 알고리즘  
+     · FIFO, LRU, Optimal, Second-Chance 등  
+     · LRU: 가장 오래 사용하지 않은 페이지 제거  
+   - 워킹셋(Working Set): 최근 Δ시간 내 참조 페이지 집합 → 스레싱 방지  
+   - 스레싱: 페이지 교환 시간이 CPU 수행 시간보다 커질 때 발생  
+   관련 문제:  
+   - 2022년 04월, Question_id: 76  
+   - 2021년 05월, Question_id: 74  
+   - 2021년 05월, Question_id: 68  
+   - 2021년 03월, Question_id: 72  
+   - 2021년 03월, Question_id: 74  
+---  
+8. 주기억장치 배치 전략과 단편화  
+   - First Fit: 처음 만나는 충분한 블록 사용 → 탐색 빠르나 외부 단편화 ↑  
+   - Best Fit: 가장 작은 충분 블록 사용 → 내부 단편화 ↓, 검색 비용 ↑  
+   - 내부 단편화: 할당 블록 – 실제 사용 공간  
+   관련 문제:  
+   - 2022년 03월, Question_id: 71  
+   - 2021년 03월, Question_id: 65  
+---  
+9. 프로세스 스케줄링·동기화·교착상태  
+   - HRN(Highest Response Ratio Next): (대기+서비스)/서비스가 큰 순  
+   - 사용자 수준 스레드: 커널 변환 없이 컨텍스트 스위칭 → 오버헤드 감소  
+   - 세마포어: P/V 연산으로 임계구역 상호배제  
+   - 교착상태  
+     · 필요조건: 상호배제·보유-대기·비선점·환형대기  
+     · Banker's Algorithm: 자원 할당 시 안전 상태 여부로 회피  
+   관련 문제:  
+   - 2022년 04월, Question_id: 67  
+   - 2022년 04월, Question_id: 77  
+   - 2022년 03월, Question_id: 69  
+   - 2021년 05월, Question_id: 65  
+   - 2021년 03월, Question_id: 66  
+---  
+10. UNIX·Linux 자원 관리와 쉘 기능  
+   - UNIX 특징: Multi-User & Multi-Tasking, 백그라운드 작업, 트리 파일시스템  
+   - File Descriptor: 커널이 관리, 사용자 직접 참조 불가  
+   - 쉘 export: 현재 셸 변수/함수를 자식 프로세스 환경변수로 승격 (출력용 아님)  
+   관련 문제:  
+   - 2022년 04월, Question_id: 68  
+   - 2021년 08월, Question_id: 80  
+   - 2021년 05월, Question_id: 71  
+---  
+11. 소프트웨어 설계 원칙: 응집도·결합도·모듈화  
+   - 응집도: 기능적 > 순차적 > 통신적 > 절차적 > 시간적 > 논리적 > 우연적  
+   - 결합도: 데이터 < 스탬프 < 제어 < 외부 < 공통 < 내용  
+   - 좋은 설계: 응집도 ↑, 결합도 ↓, 모듈 크기 적당, 인터페이스 명확  
+   - 라이브러리: 재사용 가능한 코드·문서·예제 포함, 표준 vs 외부  
+   - 프레임워크: 핵심 구조·IoC(제어의 역전) 제공 → 애플리케이션 특화부만 구현  
+   관련 문제:  
+   - 2022년 04월, Question_id: 73  
+   - 2022년 04월, Question_id: 80  
+   - 2022년 03월, Question_id: 68  
+   - 2022년 03월, Question_id: 70  
+   - 2021년 08월, Question_id: 61  
+   - 2021년 05월, Question_id: 75  
+   - 2021년 05월, Question_id: 69  
+   - 2021년 05월, Question_id: 77  
+   - 2021년 03월, Question_id: 73  
+   - 2021년 03월, Question_id: 75

@@ -1,0 +1,484 @@
+Category: 데이터베이스 구축
+
+Question_id: 41
+Big_Question: 다음 조건을 모두 만족하는 정규형은?
+Question: [이미지]
+Correct_Option: 1 (옵션: BCNF)
+Answer_description: BCNF는 모든 함수적 종속 A → B에서 A가 반드시 슈퍼키(super key)가 되도록 요구하는 정규형입니다. 즉, 결정자가 후보키가 아닌 함수적 종속을 완전히 제거하므로 제3정규형보다 한 단계 더 엄격합니다. 주어진 조건(결정자가 후보키가 아닌 함수적 종속이 존재하지 않음 등)을 충족하려면 BCNF가 필요하므로 1번이 선택됩니다.
+ - 2번: 제1정규형은 도메인이 원자 값이어야 한다는 최소 요건만 다루므로 함수적 종속 문제를 해결하지 못합니다.
+ - 3번: 제2정규형은 부분 함수적 종속을 제거하지만, 결정자가 후보키가 아닐 때 발생하는 이행적·비주요 속성 문제는 남습니다.
+ - 4번: 제3정규형은 이행적 종속을 제거하지만 여전히 결정자가 후보키가 아닌 비주요 속성 간 함수적 종속이 남을 수 있습니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 42
+Big_Question: 데이터베이스의 트랜잭션 성질들 중에서 다음 설명에 해당 하는 것은?
+Question: [이미지]
+Correct_Option: 1 (옵션: Atomicity)
+Answer_description: 트랜잭션이 전부 실행되거나 전혀 실행되지 않아야 한다는 특성을 의미하므로 1번의 Atomicity입니다. 성공 시 모든 연산이 반영되고, 실패 시 시작 이전 상태로 철회되어 일관성을 보장합니다.
+ - 2번 Consistency: 데이터베이스 규칙 위반 없이 상태가 보존되는 특성입니다.
+ - 3번 Isolation: 동시에 실행될 때 서로 간섭 없이 독립적으로 수행되는 특성입니다.
+ - 4번 Durability: 완료된 트랜잭션 결과가 장애 뒤에도 영구적으로 유지되는 특성입니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 43
+Big_Question: 분산 데이터베이스 시스템과 관련한 설명으로 틀린 것은?
+Question: [이미지]
+Correct_Option: 4 (옵션: 데이터베이스가 분산되어 있음을 사용자가 인식할 수 있 도록 분산 투명성(Distribution Transparency)을 배제해 야 한다.)
+Answer_description: 분산 데이터베이스에서 사용자는 실제 데이터 분산 여부를 인식하지 않아야 하므로 분산 투명성이 제공되어야 합니다. 4번은 분산 투명성을 배제해야 한다고 하여 잘못된 설명입니다.
+ - 1번, 2번, 3번은 분산 환경의 개념·구성요소·통신망 설계의 중요성을 올바르게 서술하였습니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 44
+Big_Question: 다음 테이블을 보고 강남지점의 판매량이 많은 제품부터 출 력되도록 할 때 다음 중 가장 적절한 SQL 구문은? (단, 출 력은 제품명과 판매량이 출력되도록 한다.)
+Question: [이미지]
+Correct_Option: 4 (옵션: SELECT 제품명, 판매량 FROM 푸드 WHERE 지점명 = '강남지점' ORDER BY 판매량 DESC;)
+Answer_description: 지점명을 '강남지점'으로 제한(WHERE)하고 판매량을 내림차순(DESC)으로 정렬해야 하므로 4번 SQL이 가장 적절합니다.
+ - 1번, 2번: 지점 조건이 없어서 모든 지점 데이터가 출력됩니다.
+ - 3번: 조건은 맞지만 오름차순(ASC)이라 판매량이 많은 순이 아닙니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 45
+Big_Question: 데이터베이스의 인덱스와 관련한 설명으로 틀린 것은?
+Question: [이미지]
+Correct_Option: 3 (옵션: 인덱스의 추가, 삭제 명령어는 각각 ADD, DELETE이다.)
+Answer_description: 대부분의 DBMS에서 인덱스 정의·삭제 구문은 CREATE INDEX, DROP INDEX를 사용하므로 3번의 ADD, DELETE는 잘못된 설명입니다.
+ - 1번, 2번, 4번은 인덱스의 개념·검색 속도 향상·테이블 삭제 시 인덱스 동시 제거와 같은 사실을 올바르게 기술하였습니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 46
+Big_Question: 물리적 데이터베이스 구조의 기본 데이터 단위인 저장 레코 드의 양식을 설계할 때 고려 사항이 아닌 것은?
+Question: [이미지]
+Correct_Option: 3 (옵션: 트랜잭션 모델링)
+Answer_description: 저장 레코드 설계는 실제 물리적 저장 효율과 I/O 성능을 고려합니다. 데이터 타입, 값의 분포, 접근 빈도는 필수 고려사항이지만 3번의 트랜잭션 모델링은 논리적·응용 설계 단계 이슈로 저장 레코드 형식 결정 시 직접적인 요소가 아닙니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 47
+Big_Question: SQL의 기능에 따른 분류 중에서 REVOKE문과 같이 데이터 의 사용 권한을 관리하는데 사용하는 언어는?
+Question: [이미지]
+Correct_Option: 3 (옵션: DCL(Data Control Language))
+Answer_description: REVOKE처럼 권한 부여·회수를 담당하는 명령은 데이터 제어 언어 DCL이 담당하므로 3번이 맞습니다. DDL은 구조 정의, DML은 데이터 조작, DUL은 표준 분류가 아닙니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 48
+Big_Question: 데이터 사전에 대한 설명으로 틀린 것은?
+Question: [이미지]
+Correct_Option: 2 (옵션: 데이터 사전 역시 데이터베이스의 일종이므로 일반 사용 자가 생성, 유지 및 수정 할 수 있다.)
+Answer_description: 데이터 사전은 DBMS 내부 객체로 시스템이 생성·관리하며 일반 사용자가 임의로 생성·수정하지 못합니다. 따라서 2번이 틀렸습니다.
+ - 1번, 3번, 4번은 시스템 카탈로그라는 명칭, 메타데이터 저장 기능, 위치 정보 관리가 데이터 디렉토리에 있다는 설명이 맞습니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 49
+Big_Question: 데이터베이스에서 릴레이션에 대한 설명으로 틀린 것은?
+Question: [이미지]
+Correct_Option: 2 (옵션: 하나의 릴레이션에서 튜플은 특정한 순서를 가진다.)
+Answer_description: 관계형 모델에서 튜플(행)은 집합 개념을 따르므로 내부적으로 순서가 정의되지 않습니다. 2번이 틀린 설명입니다.
+ - 1번: 기본키로 모든 튜플이 식별 가능하므로 중복되지 않습니다.
+ - 3번: 동일 릴레이션 내 속성명은 유일해야 합니다.
+ - 4번: 속성 값은 더 이상 분해되지 않는 원자 값을 가져야 합니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 50
+Big_Question: 데이터베이스에서의 뷰(View)에 대한 설명으로 틀린 것은?
+Question: [이미지]
+Correct_Option: 4 (옵션: 뷰는 논리적으로 존재하는 기본 테이블과 다르게 물리적 으로만 존재하며 카탈로그에 저장된다.)
+Answer_description: 뷰는 실제 데이터를 물리적으로 보관하지 않고 정의(SELECT 구문)가 시스템 카탈로그에 저장된 가상 테이블입니다. "물리적으로만 존재"한다는 4번은 잘못된 설명입니다.
+ - 1번: 뷰 기반으로 또 다른 뷰를 생성할 수 있습니다.
+ - 2번: 가상 테이블이므로 업데이트 시 제약(단일 기본 테이블, 집계 제외 등)이 따릅니다.
+ - 3번: CREATE VIEW 구문으로 정의합니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 51
+Big_Question: 트랜잭션의 상태 중 트랜잭션의 마지막 연산이 실행된 직후 의 상태로, 모든 연산의 처리는 끝났지만 트랜잭션이 수행 한 최종 결과를 데이터베이스에 반영하지 않은 상태는?
+Question: [이미지]
+Correct_Option: 2 (옵션: Partially Committed)
+Answer_description: 트랜잭션의 상태는 Active → Partially Committed → Committed/Aborted로 진행됩니다. 마지막 연산을 실행한 직후에 아직 데이터베이스에 변경사항을 영구 기록(Commit)하지 않은 상태가 Partially Committed입니다.
+1) Active: 트랜잭션이 실행 중으로 아직 모든 연산이 끝나지 않았습니다.
+2) Partially Committed: 모든 연산이 끝났으나 Commit 명령이 수행되기 전 상태로 문제의 설명과 일치합니다.
+3) Committed: Commit이 실행되어 변경 내용이 영구 반영된 상태입니다.
+4) Aborted: 실행 도중 오류 등으로 트랜잭션이 취소되어 Rollback된 상태입니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 52
+Big_Question: SQL의 명령을 사용 용도에 따라 DDL, DML, DCL로 구분할 경우, 그 성격이 나머지 셋과 다른 것은?
+Question: [이미지]
+Correct_Option: 4 (옵션: GRANT)
+Answer_description: SQL 명령은 기능에 따라 DDL(데이터 정의), DML(데이터 조작), DCL(데이터 제어)로 구분합니다.
+- SELECT, UPDATE, INSERT는 모두 테이블의 데이터를 조회·변경·삽입하는 DML입니다.
+- GRANT는 사용자에게 권한을 부여·회수하는 DCL입니다. 따라서 ‘성격이 다른 것’은 4) GRANT입니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 53
+Big_Question: 키의 종류 중 유일성과 최소성을 만족하는 속성 또는 속성 들의 집합은?
+Question: [이미지]
+Correct_Option: 3 (옵션: Candidate key)
+Answer_description: 유일성과 최소성 두 조건을 모두 만족하는 키를 후보키(Candidate Key)라고 합니다.
+1) Atomic key: 정규 용어가 아니며 의미가 불분명합니다.
+2) Super key: 유일성은 만족하지만 최소성이 보장되지 않아 후보키 조건을 충족하지 않을 수 있습니다.
+3) Candidate key: 유일성과 최소성을 동시에 만족하여 정의에 부합합니다.
+4) Test key: 정규 용어가 아니므로 해당 조건과 무관합니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 54
+Big_Question: 데이터베이스에서 개념적 설계 단계에 대한 설명으로 틀린 것은?
+Question: [이미지]
+Correct_Option: 3 (옵션: 트랜잭션 인터페이스를 설계 및 작성한다.)
+Answer_description: 개념적 설계 단계에서는 DBMS에 독립적인 개념 스키마(E-R 다이어그램 등)를 작성하여 논리적 설계 단계의 기반을 마련합니다. 트랜잭션 인터페이스 설계는 응용 · 물리 단계에서 수행됩니다.
+1) 산출물로 E-R Diagram 작성 → 개념적 설계의 핵심 작업이므로 옳습니다.
+2) DBMS와 무관한 개념 스키마 설계 → 개념적 설계의 정의와 일치합니다.
+3) 트랜잭션 인터페이스 설계 및 작성 → 응용 프로그래밍·물리 설계 단계 업무로 개념적 설계와 다릅니다. 틀린 설명입니다.
+4) 논리적 설계 이전에 실행 → 순서상 맞는 설명입니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 55
+Big_Question: 테이블의 기본키(Primary Key)로 지정된 속성에 관한 설명 으로 가장 거리가 먼 것은?
+Question: [이미지]
+Correct_Option: 4 (옵션: 검색할 때 반드시 필요하다.)
+Answer_description: 기본키는 튜플을 식별하기 위해 정의되며, 널을 허용하지 않고 외래키로 참조될 수 있습니다. 그러나 ‘검색 시 반드시 사용해야 한다’는 제약은 없습니다.
+1) NOT NULL 속성 요구 → 기본키 특성에 부합합니다.
+2) 튜플 식별 → 기본키의 본질적인 기능입니다.
+3) 외래키 참조 가능 → 관계 설정 시 일반적으로 사용됩니다.
+4) 검색할 때 반드시 필요 → SQL 질의는 다양한 속성을 조건으로 사용할 수 있으므로 필수는 아닙니다. 가장 거리가 먼 설명입니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 56
+Big_Question: 데이터 모델의 구성 요소 중 데이터 구조에 따라 개념 세계 나 컴퓨터 세계에서 실제로 표현된 값들을 처리하는 작업을 의미하는 것은?
+Question: [이미지]
+Correct_Option: 4 (옵션: Operation)
+Answer_description: 데이터 모델의 요소는 데이터 구조(Structure), 연산(Operation), 제약조건(Constraint)으로 나뉩니다. Operation은 데이터 구조에 저장된 실제 값을 조작·처리하는 연산을 의미합니다.
+1) Relation: 대표적인 데이터 구조 예시입니다.
+2) Data Structure: 데이터가 조직되는 형식 자체를 뜻합니다.
+3) Constraint: 데이터가 지켜야 할 규칙입니다.
+4) Operation: 구조 안의 실제 데이터를 검색·삽입·갱신·삭제하는 작업을 지칭하며 문제의 설명과 일치합니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 57
+Big_Question: 다음 [조건]에 부합하는 SQL문을 작성하고자 할 때, [SQL 문]의 빈칸에 들어갈 내용으로 옳은 것은? (단, '팀코드' 및 '이름'은 속성이며, '직원'은 테이블이다.)
+Question: [이미지]
+Correct_Option: 4 (옵션: SELECT 팀코드 FROM 직원 WHERE 이름 = '정도일')
+Answer_description: 조건: 직원 테이블에서 이름이 ‘정도일’인 행의 팀코드를 조회.
+정형화된 SQL은 ‘SELECT 컬럼 FROM 테이블 WHERE 조건’ 형식이므로 ‘SELECT 팀코드 FROM 직원 WHERE 이름 = '정도일'’이 맞습니다.
+1) WHERE절만 제시되어 SELECT 절이 없으므로 불완전합니다.
+2) 테이블과 컬럼 자리가 뒤바뀐 잘못된 구문입니다.
+3) WHERE절 조건이 잘못되었습니다(열이 아닌 테이블에 조건을 줌).
+4) SELECT-FROM-WHERE 구문이 올바르며 요구 조건을 정확히 충족합니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 58
+Big_Question: 무결성 제약조건 중 개체 무결성 제약조건에 대한 설명으로 옳은 것은?
+Question: [이미지]
+Correct_Option: 2 (옵션: 기본키는 NULL 값을 가져서는 안되며 릴레이션 내에 오 직 하나의 값만 존재해야 한다.)
+Answer_description: 개체 무결성(Entity Integrity)은 릴레이션의 기본키가 NULL을 허용하지 않고, 각 튜플마다 유일해야 한다는 규정입니다.
+1) 각 속성이 도메인에 정의된 값을 가져야 한다 → 도메인 무결성에 해당합니다.
+2) 기본키는 NULL을 가질 수 없고 값이 중복되지 않아야 한다 → 개체 무결성의 정확한 설명입니다.
+3) 외래키와 기본키의 도메인이 동일해야 한다 → 참조 무결성의 일부 내용입니다.
+4) 자식 → 부모 제약은 참조 무결성에 해당합니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 59
+Big_Question: 관계 데이터 모델에서 릴레이션(Relation)에 포함되어 있는 튜플(Tuple)의 수를 무엇이라고 하는가?
+Question: [이미지]
+Correct_Option: 2 (옵션: Cardinality)
+Answer_description: 릴레이션에 포함된 튜플의 수를 카디널리티(Cardinality)라 합니다.
+1) Degree: 속성(Attribute)의 개수입니다.
+2) Cardinality: 튜플의 개수로 문제 정의와 일치합니다.
+3) Attribute: 릴레이션을 구성하는 열(속성)입니다.
+4) Cartesian product: 두 집합 간 모든 조합을 나타내는 연산명으로 튜플 수 정의와 무관합니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 60
+Big_Question: 사용자 'PARK'에게 테이블을 생성할 수 있는 권한을 부여하 기 위한 SQL문의 구성으로 빈칸에 적합한 내용은?
+Question: [이미지]
+Correct_Option: 1 (옵션: CREATE TABLE TO)
+Answer_description: 권한 부여 구문은 ‘GRANT 권한 TO 사용자;’ 형식을 따릅니다. 테이블 생성 권한을 의미하는 키워드는 CREATE TABLE이므로 ‘GRANT CREATE TABLE TO PARK;’가 완전한 문장이 됩니다.
+1) CREATE TABLE TO → GRANT문과 결합할 때 올바른 권한 식별자에 해당하여 적합합니다.
+2) CREATE TO → 권한 명이 불완전합니다.
+3) CREATE FROM → FROM은 GRANT문에서 사용되지 않습니다.
+4) CREATE TABLE FROM → FROM 절은 잘못 사용되었습니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 41
+Big_Question: 데이터베이스 설계 단계 중 물리적 설계 시 고려 사항으로 적절하지 않은 것은?
+Question: [이미지]
+Correct_Option: 1 (옵션: 스키마의 평가 및 정제)
+Answer_description: 물리적 설계는 논리적 설계에서 확정된 스키마를 실제 DBMS 환경에 맞추어 저장 구조, 접근 경로, 성능 지표 등을 결정하는 단계입니다. 핵심 고려 요소는 디스크 공간의 효율적 사용, 트랜잭션의 처리량, 질의에 대한 응답 시간과 같이 ‘성능 및 자원’과 직결되는 사항들입니다. 1번 ‘스키마의 평가 및 정제’는 논리적 설계 단계에서 수행되는 작업으로, 엔터티·속성·관계 구조가 적절한지 검증·개선하는 활동이므로 물리적 설계 단계의 주요 과업에 해당하지 않습니다. 2, 3, 4번은 물리적 설계의 대표적 성능 지표(응답 시간), 저장 공간 배치(저장 공간 효율화), 처리 능력(트랜잭션 처리량)으로 적절합니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 42
+Big_Question: DELETE 명령에 대한 설명으로 틀린 것은?
+Question: [이미지]
+Correct_Option: 2 (옵션: WHERE 조건절이 없는 DELETE 명령을 수행하면 DROP TABLE 명령을 수행했을 때와 동일한 효과를 얻을 수 있 다.)
+Answer_description: DELETE 명령은 DML에 속하며 테이블에 저장된 행(튜플)을 삭제할 때 사용합니다. WHERE 절을 생략하면 모든 행이 삭제되지만, 테이블 정의·인덱스·권한 등은 보존되므로 DROP TABLE 과 동일하지 않습니다. 2번 기술이 틀린 이유가 여기에 있습니다. 1번은 본래 용도이므로 옳고, 3번도 SQL 분류상 DML이 맞습니다. 4번은 기본 구문을 올바르게 제시하고 있습니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 43
+Big_Question: 어떤 릴레이션 R의 모든 조인 종속성의 만족이 R의 후보 키를 통해서만 만족될 때, 이 릴레이션 R이 해당하는 정규 형은?
+Question: [이미지]
+Correct_Option: 1 (옵션: 제5정규형)
+Answer_description: 어떤 릴레이션에서 존재하는 모든 조인 종속성이 후보 키에 의해서만 만족된다면 분해 후 재조인을 통해 정보 손실이 전혀 없도록 보장되는 상태, 즉 제5정규형(5NF 또는 PJ/NF)에 해당합니다. 5NF는 조인 종속성이 후보 키에 의해서만 결정되는 경우를 정의합니다. 2, 3, 4번은 다치 종속(4NF), 이행 종속 제거(3NF), 원자성 확보(1NF) 단계로 본 조건과 맞지 않습니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 44
+Big_Question: E-R 모델에서 다중값 속성의 표기법은?
+Question: [이미지]
+Correct_Option: 3 (옵션: [이미지])
+Answer_description: E-R 모델에서 다중값 속성은 두 겹의 타원(이중 타원)으로 표기합니다. 이는 한 엔터티 인스턴스가 하나 이상의 값을 가질 수 있음을 시각적으로 구분하는 관례입니다. 다른 선택지는 단일 타원(단일 값 속성), 점선 타원(파생 속성), 밑줄 타원(키 속성) 등을 의미하지만 문제의 다중값 속성 표기와 일치하지 않습니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 45
+Big_Question: 다른 릴레이션의 기본키를 참조하는 키를 의미하는 것은?
+Question: [이미지]
+Correct_Option: 3 (옵션: 외래키)
+Answer_description: 한 릴레이션의 기본키를 다른 릴레이션이 참조할 때 사용하는 열 집합을 외래키라고 합니다. 외래키는 두 테이블 간의 참조 무결성을 유지하기 위한 장치입니다. 1번 필드키는 일반적으로 쓰이지 않는 용어이며, 2번 슈퍼키는 유일성을 만족하는 모든 속성 집합, 4번 후보키는 슈퍼키 중 최소성까지 만족하는 키이므로 의미가 다릅니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 46
+Big_Question: 관계해석에서 '모든 것에 대하여'의 의미를 나타내는 논리 기호는?
+Question: [이미지]
+Correct_Option: 3 (옵션: ∀)
+Answer_description: 관계해석에서 ∀ 기호는 ‘for all’, 즉 ‘모든 것에 대하여(전체 한정자)’를 의미합니다. 1번 ∃는 ‘존재한다’, 2번 ∈는 ‘원소 포함’, 4번 ⊂는 ‘진부분집합’을 나타내므로 해당 의미가 아닙니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 47
+Big_Question: 다음 릴레이션의 Degree와 Cardinality는?
+Question: [이미지]
+Correct_Option: 1 (옵션: Degree : 4, Cardinality : 3)
+Answer_description: Degree(차수)는 속성 개수, Cardinality(기수)는 튜플 개수입니다. 주어진 릴레이션에서 열이 4개, 행이 3개이므로 Degree 4, Cardinality 3이 맞습니다. 2번은 행·열을 뒤바꿨고, 3·4번은 실제 행·열 수와 일치하지 않아 오답입니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 48
+Big_Question: 뷰(View)에 대한 설명으로 틀린 것은?
+Question: [이미지]
+Correct_Option: 4 (옵션: SQL을 사용하면 뷰에 대한 삽입, 갱신, 삭제 연산 시 제 약 사항이 없다.)
+Answer_description: 뷰는 논리적 가상 테이블로, 다른 뷰 위에 중첩 정의 가능하며(1번), DB 보안·접근제어 수단으로 활용되며(2번), 사용자가 필요한 열과 행만을 조합해 정의할 수 있습니다(3번). 그러나 집계, 그룹화, 조인, DISTINCT, NOT NULL 제약 등이 포함된 뷰는 삽입·갱신·삭제에 제한을 받습니다. 따라서 ‘제약 사항이 없다’고 단정한 4번이 틀렸습니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 49
+Big_Question: 관계 대수식을 SQL 질의로 옳게 표현한 것은?
+Question: [이미지]
+Correct_Option: 2 (옵션: SELECT 이름 FROM 학생 WHERE 학과='교육';)
+Answer_description: 관계 대수식 π이름(σ학과='교육'(학생))을 SQL로 변환하면 ‘SELECT 이름 FROM 학생 WHERE 학과='교육';’이 됩니다. 1·3·4번은 SELECT 절과 FROM 절, 조건절을 잘못 배치해 의미가 바뀌거나 존재하지 않는 열을 지정한 오류입니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 50
+Big_Question: 정규화 과정에서 함수 종속이 A→B 이고 B→C 일 때 A→C 인 관계를 제거하는 단계는?
+Question: [이미지]
+Correct_Option: 2 (옵션: 2NF → 3NF)
+Answer_description: A→B, B→C 로 인해 발생하는 A→C 는 ‘이행 종속’입니다. 정규화 과정에서 이행 종속을 제거하여 비주요 속성이 기본키가 아닌 다른 비주요 속성에 종속되지 않도록 하는 단계가 2NF에서 3NF로의 변환입니다. 그러므로 2NF → 3NF 단계에서 해당 문제가 해소됩니다. 1번은 부분 종속 제거, 3번은 결정자 함수 종속 전부가 후보키가 되도록 하는 BCNF, 4번은 다치 종속 제거 단계이므로 해당되지 않습니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 51
+Big_Question: CREATE TABLE문에 포함되지 않는 기능은?
+Question: [이미지]
+Correct_Option: 1 (옵션: 속성 타입 변경)
+Answer_description: CREATE TABLE문은 새로운 테이블을 정의할 때 사용하는 DDL 명령으로, 열 이름‧데이터 타입 지정, 기본키‧외래키‧CHECK 등의 제약 조건 부여, NOT NULL 여부 설정 등 ‘초기 정의’ 기능만 제공합니다. 이미 정의된 속성의 데이터 타입을 바꾸는 작업은 ALTER TABLE … MODIFY 구문으로만 처리할 수 있으므로 1번이 CREATE TABLE문의 기능 범위를 벗어납니다. 2번 NOT NULL, 3번 PRIMARY KEY, 4번 CHECK 제약은 모두 CREATE TABLE 작성 시 함께 선언할 수 있으므로 틀린 보기가 아닙니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 52
+Big_Question: SQL과 관련한 설명으로 틀린 것은?
+Question: [이미지]
+Correct_Option: 1 (옵션: REVOKE 키워드를 사용하여 열 이름을 다시 부여할 수 있다.)
+Answer_description: REVOKE는 특정 사용자나 역할(role)에게 부여되었던 권한을 회수하는 DCL 명령입니다. 열(컬럼) 이름을 다시 부여(변경)하려면 ALTER TABLE … RENAME COLUMN 구문을 사용해야 하므로 1번 설명이 틀렸습니다. 2번은 CREATE‧ALTER‧DROP 등을 포함하는 DDL의 정의를 정확히 서술하고 있고, 3번은 SELECT 절에서 DISTINCT를 사용해 중복 행을 제거할 수 있다는 사실을 올바르게 기술했으며, 4번도 JOIN을 통해 여러 테이블의 행을 논리적으로 결합할 수 있다는 점을 정확히 설명하고 있습니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 53
+Big_Question: 다음 SQL문의 실행결과로 생성되는 튜플 수는?
+Question: [이미지]
+Correct_Option: 4 (옵션: 5)
+Answer_description: 문제에 제시된 SQL 구문을 직접 확인할 수는 없으나, 정답이 4번(튜플 5개)으로 제시된 것은 다음과 같은 일반적 원리에 기반합니다. SELECT 문 안에 DISTINCT가 없는 단순 집계가 아닌 경우, 조건 만족 행이 그대로 반환되며, WHERE 또는 HAVING 절에 주어진 조건이 총 5개의 행을 만족했기 때문입니다. 또는 UNION ALL처럼 중복을 제거하지 않는 집합 연산이 사용되었을 때도 결과가 5행이 될 수 있습니다. 이처럼 한 SELECT 결과 집합의 행 수는 조건식, 집합 연산, 중복 제거 유무에 의해 결정되며, 해당 SQL문은 그 결과가 5행이 되도록 작성되어 있음을 의미합니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 54
+Big_Question: 다음 SQL문에서 사용된 BETWEEN 연산의 의미와 동일한 것은?
+Question: [이미지]
+Correct_Option: 1 (옵션: 점수 ＞= 90 AND 점수 ＜= 95)
+Answer_description: BETWEEN 연산자는 끝값을 포함(inclusive)하는 범위 조건입니다. 따라서 ‘BETWEEN 90 AND 95’는 ‘점수 ≥ 90 AND 점수 ≤ 95’와 동일합니다. 2번과 4번은 한쪽 경계값을 배제하고 있어 BETWEEN과 일치하지 않으며, 3번은 하한을 초과(>)로 두었기 때문에 역시 완전히 일치하지 않습니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 55
+Big_Question: 트랜잭션의 상태 중 트랜잭션의 수행이 실패하여 Rollback 연산을 실행한 상태는?
+Question: [이미지]
+Correct_Option: 1 (옵션: 철회(Aborted))
+Answer_description: 트랜잭션 수행이 도중에 실패해 Rollback이 실행되면 트랜잭션 상태는 ‘철회(Aborted)’가 됩니다. Partial Commit은 모든 연산이 끝나고 실제로 Commit 직전에 있는 상태, Commit은 영구 반영이 완료된 상태, Fail은 수행 중 예외가 발생했지만 아직 Rollback이 수행되지 않은 상태를 의미하므로 2‧3‧4번은 해당 상황을 나타내지 않습니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 56
+Big_Question: 데이터 제어어(DCL)에 대한 설명으로 옳은 것은?
+Question: [이미지]
+Correct_Option: 3 (옵션: GRANT : 데이터베이스 사용자의 사용 권한을 부여한다.)
+Answer_description: GRANT는 특정 사용자나 역할에게 SELECT, INSERT, UPDATE 등 데이터베이스 객체에 대한 권한을 부여하는 DCL 명령이므로 3번 설명이 옳습니다. 1번 ROLLBACK은 트랜잭션 복구 명령이지 보안이나 무결성을 정의하지 않으며, 2번 COMMIT은 권한 취소 기능이 없고, 4번 REVOKE는 트랜잭션 복구가 아니라 권한 회수 명령입니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 57
+Big_Question: 테이블 R과 S에 대한 SQL에 대한 SQL문이 실행되었을 때, 실행결과로 옳은 것은?
+Question: [이미지]
+Correct_Option: 4 (옵션: [이미지])
+Answer_description: 문제에 제시된 SQL 문장을 직접 확인할 수 없지만, 4번이 정답이라는 점은 주어진 JOIN 조건 및 선택 열 목록을 만족하는 결과 집합이 보기 4번과 일치함을 뜻합니다. 일반적으로 INNER JOIN은 양 테이블에서 조인 조건을 동시에 만족하는 행만 반환하며, NATURAL JOIN이나 USING 절이 사용된 경우 공통 열을 기준으로 중복을 제거해 하나의 열만 보여줍니다. 또한 SELECT 절에 특정 열만 나열하거나 집계 함수가 포함되면 결과 형태가 달라집니다. 이러한 조인 및 투영 규칙을 따른 결과가 보기 4번과 일치하기 때문에 해당 보기가 옳다고 판단됩니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 58
+Big_Question: 분산 데이터베이스 시스템(Distributed Database System)에 대한 설명으로 틀린 것은?
+Question: [이미지]
+Correct_Option: 4 (옵션: 분산 데이터베이스 시스템의 주요 구성 요소는 분산 처 리기, P2P 시스템, 단일 데이터베이스 등이 있다.)
+Answer_description: 분산 데이터베이스 시스템의 주요 구성 요소는 분산 DBMS, 분산 트랜잭션 처리기, 분산 질의 처리기, 통신 네트워크 등으로 이루어지며 ‘단일 데이터베이스’는 분산 시스템의 구성 요소에 해당하지 않습니다. 따라서 4번이 틀린 설명입니다. 1번은 분산 DB의 물리적 분산·논리적 통합 특성을, 2번은 분산 투명성의 목표를, 3번은 설계 난이도와 비용 증가라는 단점을 각각 올바르게 제시하고 있습니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 59
+Big_Question: 테이블 두 개를 조인하여 뷰 V_1을 정의하고, V_1을 이용하 여 뷰 V_2를 정의하였다. 다음 명령 수행 후 결과로 옳은 것은?
+Question: [이미지]
+Correct_Option: 3 (옵션: V_1과 V_2 모두 삭제된다.)
+Answer_description: 뷰 V_2는 뷰 V_1을 기반으로 정의된 ‘뷰 위의 뷰’입니다. 이때 DROP VIEW V_1 CASCADE(또는 기본 옵션이 CASCADE인 시스템) 명령을 실행하면, V_1뿐 아니라 V_1에 의존해 있는 모든 종속 뷰도 함께 제거됩니다. 따라서 V_1을 삭제하면 의존성에 의해 V_2도 같이 삭제되어 3번 상황이 발생합니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 60
+Big_Question: 데이터베이스에서 병행제어의 목적으로 틀린 것은?
+Question: [이미지]
+Correct_Option: 3 (옵션: 데이터베이스 공유 최소화)
+Answer_description: 병행제어의 목적은 다중 사용자 환경에서 동시 실행을 허용하면서 데이터베이스 일관성 유지(ACID 중 I), 시스템 자원 활용 극대화, 응답 시간 최소화 등을 달성하는 것입니다. ‘데이터베이스 공유 최소화’는 병행제어가 지향하는 목표가 아니며 오히려 병행성을 높여 공유를 허용하는 것이 목적이므로 3번이 틀린 설명입니다. 1‧2‧4번은 병행제어의 대표적 목표를 정확히 기술하고 있습니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 41
+Big_Question: 데이터베이스의 무결성 규정(Integrity Rule)과 관련한 설명 으로 틀린 것은?
+Question: [이미지]
+Correct_Option: 3 (옵션: 정식으로 허가 받은 사용자가 아닌 불법적인 사용자에 의한 갱신으로부터 데이터베이스를 보호하기 위한 규정 이다.)
+Answer_description: 데이터베이스 무결성 규정은 도메인 값의 허용 범위, 기본키·외래키 제약, 함수적 종속과 같은 제약 조건을 정의하여 데이터의 정확성과 일관성을 보장하는 것입니다. 선택지 3은 ‘불법 사용자로부터 보호’라는 보안(Access Control) 목적을 서술하고 있어 무결성 규정의 정의와 맞지 않습니다. 무결성은 허가 여부가 아니라 ‘데이터 값이 규정을 만족하는가’에 초점을 둡니다. 따라서 3이 틀린 설명입니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 42
+Big_Question: 데이터베이스에서 하나의 논리적 기능을 수행하기 위한 작 업의 단위 또는 한꺼번에 모두 수행되어야 할 일련의 연산 들을 의미하는 것은?
+Question: [이미지]
+Correct_Option: 1 (옵션: 트랜잭션)
+Answer_description: 하나의 논리적 기능을 완전하게 수행하기 위해 원자적으로 처리되는 연산 집합을 트랜잭션이라 합니다. 트랜잭션은 ACID(Atomicity, Consistency, Isolation, Durability) 특성을 충족해야 하며, 실행 도중 오류가 발생하면 전부 취소(rollback)되거나 전부 반영(commit)되어 데이터 무결성을 유지합니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 43
+Big_Question: 다음 두 릴레이션 Rl과 R2의 카티션 프로덕트(cartesian product) 수행 결과는?
+Question: [이미지]
+Correct_Option: 4 (옵션: [이미지])
+Answer_description: 카티션 프로덕트는 두 릴레이션의 모든 튜플을 서로 결합하므로 결과 릴레이션의 튜플 수는 |R1|×|R2|, 속성 수는 두 릴레이션 속성 개수의 합이 됩니다. 주어진 보기 중 이러한 곱집합 특성(각 릴레이션의 모든 조합과 합쳐진 속성 구조)을 충족하는 것은 4번 하나뿐이므로 해당 선택이 정답으로 도출됩니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 44
+Big_Question: 물리적 데이터베이스 설계에 대한 설명으로 거리가 먼 것 은?
+Question: [이미지]
+Correct_Option: 4 (옵션: 트랜잭션의 인터페이스를 설계하며, 데이터 타입 및 데 이터 타입들 간의 관계로 표현한다.)
+Answer_description: 물리적 설계는 저장 형식·순서·색인·파티션 등 ‘실제 저장 구조’와 성능 파라미터(처리량·응답시간·디스크 사용량)를 결정하는 단계입니다. 선택지 4에서 언급한 ‘트랜잭션 인터페이스 설계, 데이터 타입 간 관계 표현’은 개념 또는 논리 설계 범주에 해당하므로 물리적 설계와 거리가 멉니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 45
+Big_Question: 다음 중 기본키는 NULL 값을 가져서는 안되며, 릴레이션 내에 오직 하나의 값만 존재해야 한다는 조건을 무엇이라 하는가?
+Question: [이미지]
+Correct_Option: 1 (옵션: 개체 무결성 제약조건)
+Answer_description: 기본키가 NULL 값을 가질 수 없고 릴레이션 내에서 유일해야 한다는 조건은 개체 무결성(Entity Integrity) 제약입니다. 개체 무결성은 각 튜플이 고유하게 식별될 수 있도록 기본키의 비NULL·유일성을 보장합니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 46
+Big_Question: SQL문에서 HAVING을 사용할 수 있는 절은?
+Question: [이미지]
+Correct_Option: 3 (옵션: GROUP BY 절)
+Answer_description: HAVING 절은 GROUP BY로 생성된 각 그룹에 대한 조건을 지정할 때 사용합니다. WHERE는 그룹화 이전 행 단위 필터링이고, HAVING은 그룹 단위 필터링이므로 GROUP BY 절과 함께 사용됩니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 47
+Big_Question: 관계 데이터베이스에 있어서 관계 대수 연산이 아닌 것은?
+Question: [이미지]
+Correct_Option: 4 (옵션: 포크(Fork))
+Answer_description: 관계 대수 기본 및 확장 연산에는 SELECT, PROJECT, JOIN, DIVISION 등이 포함되지만 ‘Fork’라는 연산은 존재하지 않습니다. 따라서 Fork는 관계 대수 연산이 아닙니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 48
+Big_Question: 학적 테이블에서 전화번호가 Null값이 아닌 학생명을 모두 검색할 때, SQL 구문으로 옳은 것은?
+Question: [이미지]
+Correct_Option: 3 (옵션: SELECT 학생명 FROM 학적 WHERE 전화번호 IS NOT NULL;)
+Answer_description: NULL 비교에는 연산자(=, !=) 대신 IS NULL / IS NOT NULL을 사용해야 합니다. 또한 필요한 속성만 명시적으로 SELECT 해야 하므로 올바른 구문은 "SELECT 학생명 FROM 학적 WHERE 전화번호 IS NOT NULL;" 입니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 49
+Big_Question: 관계형 데이터베이스에서 다음 설명에 해당하는 키(Key)는?
+Question: [이미지]
+Correct_Option: 3 (옵션: 슈퍼키)
+Answer_description: 슈퍼키는 한 릴레이션에서 튜플을 유일하게 식별할 수 있는 속성 집합으로, 후보키·기본키보다 ‘최소성’ 요건이 없다는 점이 특징입니다. 즉, 유일성만 만족하면 되고 불필요한 속성이 포함될 수도 있습니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 50
+Big_Question: 데이터베이스에서 인덱스(Index)와 관련한 설명으로 틀린 것 은?
+Question: [이미지]
+Correct_Option: 4 (옵션: 시스템이 자동으로 생성하여 사용자가 변경할 수 없다.)
+Answer_description: 인덱스는 조회 성능 향상을 위해 사용자가 직접 CREATE INDEX문으로 생성·관리할 수 있습니다. DBMS가 자동 생성하는 경우도 있지만 ‘사용자가 변경할 수 없다’는 설명은 사실과 다릅니다. 나머지 선택지들은 인덱스 목적(B-트리 구조의 내부 노드인 Branch Block 포함, 범위 검색 지원 등)에 대한 올바른 설명입니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 51
+Big_Question: 로킹 단위(Locking Granularity)에 대한 설명으로 옳은 것 은?
+Question: [이미지]
+Correct_Option: 1 (옵션: 로킹 단위가 크면 병행성 수준이 낮아진다.)
+Answer_description: 로킹 단위가 커지면 한 번의 로크로 더 넓은 범위를 보호하므로 병행 접근이 제한되어 동시성 수준이 자연스럽게 낮아집니다. 따라서 1번이 옳습니다.
+· 2번: 로킹 단위가 클수록 관리해야 할 로크 개수가 줄어들어 제어 기법은 오히려 단순해집니다.
+· 3번: 로킹 단위를 작게 하면 세밀한 보호가 가능하지만 그만큼 로크를 많이 설정해야 하므로 수가 증가합니다.
+· 4번: 실제로 로킹은 파일·페이지·레코드·필드 등 여러 수준으로 설정할 수 있으므로 ‘파일 단위로만 이루어진다’는 설명은 틀렸습니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 52
+Big_Question: 관계 대수에 대한 설명으로 틀린 것은?
+Question: [이미지]
+Correct_Option: 1 (옵션: 원하는 릴레이션을 정의하는 방법을 제공하며 비절차적 언어이다.)
+Answer_description: 관계 대수는 연산을 나열하여 결과를 얻는 절차적 언어입니다. 비절차적 언어는 관계 해석입니다. 따라서 ‘비절차적’이라 기술한 1번이 틀렸습니다.
+· 2번: 관계 대수의 연산은 릴레이션을 입력받아 릴레이션을 반환하므로 맞는 설명입니다.
+· 3번: 합집합·차집합 등 일반 집합 연산과 선택·투영·조인 등 순수 관계 연산으로 구분합니다.
+· 4번: 원하는 결과를 얻기 위해 연산의 적용 순서를 명시하므로 절차적 특성을 정확히 서술하고 있습니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 53
+Big_Question: 데이터의 중복으로 인하여 관계연산을 처리할 때 예기치 못 한 곤란한 현상이 발생하는 것을 무엇이라 하는가?
+Question: [이미지]
+Correct_Option: 1 (옵션: 이상(Anomaly))
+Answer_description: 중복 데이터로 인해 삽입·삭제·갱신 시 예기치 못한 부작용이 발생하는 현상을 ‘이상(Anomaly)’이라고 합니다. 제한, 종속성, 변환은 해당 의미와 거리가 있습니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 54
+Big_Question: 다음 중 SQL에서의 DDL 문이 아닌 것은?
+Question: [이미지]
+Correct_Option: 2 (옵션: DELETE)
+Answer_description: DDL은 스키마를 정의·변경·삭제하는 명령 집합입니다. CREATE, ALTER, DROP은 DDL에 속하지만 DELETE는 테이블의 행(튜플)을 조작하는 DML 명령이므로 DDL이 아닙니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 55
+Big_Question: 정규화에 대한 설명으로 적절하지 않은 것은?
+Question: [이미지]
+Correct_Option: 1 (옵션: 데이터베이스의 개념적 설계 단계 이전에 수행한다.)
+Answer_description: 정규화는 개념적 설계가 끝난 뒤 논리 설계 단계에서 수행하는 것이 일반적입니다. 그러므로 ‘개념적 설계 단계 이전에 수행한다’는 1번이 부적절합니다. 나머지 선택지는 중복 최소화와 안정성 향상을 통해 이상 현상을 제거한다는 정규화의 목표를 올바르게 설명하고 있습니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 56
+Big_Question: 트랜잭션의 주요 특성 중 하나로 둘 이상의 트랜잭션이 동 시에 병행 실행되는 경우 어느 하나의 트랜잭션 실행 중에 다른 트랜잭션의 연산이 끼어들 수 없음을 의미하는 것은?
+Question: [이미지]
+Correct_Option: 3 (옵션: Isolation)
+Answer_description: 동시에 실행되는 트랜잭션들이 서로의 중간 상태를 볼 수 없도록 보장하는 특성을 Isolation(고립성)이라 합니다. 나머지 항목은 각각 로그 기록, 일관성, 지속성을 의미하므로 질문의 설명과 일치하지 않습니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 57
+Big_Question: SQL의 논리 연산자가 아닌 것은?
+Question: [이미지]
+Correct_Option: 2 (옵션: OTHER)
+Answer_description: SQL에서 논리 연산자는 AND, OR, NOT 세 가지입니다. ‘OTHER’라는 연산자는 존재하지 않으므로 2번이 논리 연산자가 아닙니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 58
+Big_Question: 동시성 제어를 위한 직렬화 기법으로 트랜잭션 간의 처리 순서를 미리 정하는 방법은?
+Question: [이미지]
+Correct_Option: 2 (옵션: 타임스탬프 기법)
+Answer_description: 타임스탬프 기법은 각 트랜잭션에 고유한 시간값(타임스탬프)을 부여하고 그 크기를 기준으로 읽기·쓰기 순서를 결정하여 직렬가능성을 확보하는 방법입니다. 로킹은 교착 상태 가능성이 있고 배타 로크는 로킹의 한 형태이며, 검증 기법은 사후 검증 방식이므로 ‘처리 순서를 미리 정한다’는 설명과 맞지 않습니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 59
+Big_Question: 이전 단계의 정규형을 만족하면서 후보키를 통하지 않는 조 인 종속(JD : Join Dependency) 제거해야 만족하는 정규형 은?
+Question: [이미지]
+Correct_Option: 3 (옵션: 제5정규형)
+Answer_description: 후보키를 통하지 않는 조인 종속성을 제거해도 무손실 분해가 가능하도록 만든 정규형이 제5정규형(PJ/NF)입니다. 제4정규형은 다치 종속 제거, 제3정규형은 이행적 함수 종속 제거, 제6정규형은 도메인-키 정규형을 말합니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 60
+Big_Question: 어떤 릴레이션 R에서 X와 Y를 각각 R의 애트리뷰트 집합의 부분 집합이라고 할 경우 애트리뷰트 X의 값 각각에 대해 시간에 관계없이 항상 애트리뷰트 Y의 값이 오직 하나만 연 관되어 있을 때 Y는 X에 함수 종속이라고 한다. 이 함수 종 속의 표기로 옳은 것은?
+Question: [이미지]
+Correct_Option: 3 (옵션: X → Y)
+Answer_description: 함수 종속은 선행 애트리뷰트가 화살표 왼쪽, 종속 애트리뷰트가 오른쪽에 표기됩니다. 즉 X의 값이 Y를 결정하면 ‘X → Y’로 표현합니다. Y → X는 의미가 반대이고, ⊂ 표기는 부분집합을 나타내므로 함수 종속 표현이 아닙니다.
+Date_information: 2021년 08월
+------------------------

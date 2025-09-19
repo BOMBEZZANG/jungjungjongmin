@@ -1,0 +1,476 @@
+Category: 정보시스템 구축관리
+
+Question_id: 81
+Big_Question: 소프트웨어 개발에서 정보보안 3요소에 해당 하지 않는 설 명은?
+Question: [이미지]
+Correct_Option: 4 (옵션: 휘발성 : 인가된 사용자가 수행한 데이터는 처리 완료 즉시 폐기 되어야 한다.)
+Answer_description: 정보보안의 기본 토대는 CIA(기밀성·무결성·가용성) 3요소입니다. 1번 기밀성은 인가된 사용자만 접근하도록 하는 것으로 정의에 부합합니다. 2번 무결성은 인가된 사용자만 수정할 수 있고 전송 중 데이터가 변조되지 않아야 한다는 설명으로 정확합니다. 3번 가용성은 필요 시 정당한 사용자가 서비스를 이용할 수 있어야 한다는 의미로 바르게 서술되었습니다. 반면 4번 휘발성은 데이터가 일정 시간이 지나면 사라지는 특성을 의미할 뿐, CIA 3요소에는 포함되지 않으므로 해당 설명이 맞지 않습니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 82
+Big_Question: 어떤 외부 컴퓨터가 접속되면 접속 인가 여부를 점검해서 인가된 경우에는 접속이 허용되고, 그 반대의 경우에는 거 부할 수 있는 접근제어 유틸리티는?
+Question: [이미지]
+Correct_Option: 1 (옵션: tcp wrapper)
+Answer_description: tcp wrapper는 inetd(super-daemon)가 기동한 서비스에 접속 요청이 들어올 때 /etc/hosts.allow 및 /etc/hosts.deny 규칙을 확인하여 허용·거부를 결정하는 접근제어 유틸리티입니다. 따라서 외부 시스템 접속 시 인가 여부를 검사해 허용 또는 차단하는 도구라는 서술과 일치합니다. 2, 3, 4번은 대표적인 접근제어 유틸리티가 아니며, 문제에서 요구한 기능과 관련성이 없습니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 83
+Big_Question: 기기를 키오스크에 갖다 대면 원하는 데이터를 바로 가져올 수 있는 기술로 10㎝ 이내 근접 거리에서 기가급 속도로 데 이터 전송이 가능한 초고속 근접무선통신(NFC : Near Field Communication) 기술은?
+Question: [이미지]
+Correct_Option: 2 (옵션: Zing)
+Answer_description: Zing은 약 10 cm 이내 근접 거리에서 기가급 속도로 데이터 전송이 가능한 초고속 근접무선통신 기술입니다. 기존 NFC(수백 kbps 수준)를 훨씬 능가하는 속도를 제공한다는 점이 특징입니다. 1번 BcN은 차세대 통합망, 3번 Marine Navi는 해양 항법 서비스, 4번 C-V2X는 차량 통신 기술로 문제의 설명과 맞지 않습니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 84
+Big_Question: 취약점 관리를 위한 응용 프로그램의 보안 설정과 가장 거 리가 먼 것은?
+Question: [이미지]
+Correct_Option: 1 (옵션: 서버 관리실 출입 통제)
+Answer_description: 응용프로그램 보안 설정은 소프트웨어 내부에서 권한·정보 수집·접근 제한 등을 다루는 행위를 의미합니다. 2번 실행 프로세스 권한 설정, 3번 운영체제 접근 제한, 4번 운영체제 정보 수집 제한은 모두 이에 해당합니다. 그러나 1번 서버 관리실 출입 통제는 물리적 보안 영역으로, 애플리케이션 보안 설정과는 성격이 다르므로 가장 거리가 멉니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 85
+Big_Question: 소프트웨어 개발 프레임워크와 관련한 설명으로 가장 적절 하지 않은 것은?
+Question: [이미지]
+Correct_Option: 2 (옵션: 라이브러리와는 달리 사용자 코드에서 프레임워크를 호 출해서 사용하고, 그에 대한 제어도 사용자 코드가 가지 는 방식이다.)
+Answer_description: 프레임워크는 IoC(제어역전) 구조를 통해 개발자가 비즈니스 로직만 채워 넣도록 뼈대를 제공하는 ‘반제품’ 소프트웨어입니다. 1번·3번·4번은 이러한 특성을 정확히 설명하고 있습니다. 2번은 프레임워크를 사용자가 호출하고 통제한다는 내용으로, 라이브러리 사용 방식(Library Call)과 혼동한 설명이므로 적절하지 않습니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 86
+Big_Question: 클라우드 기반 HSM(Cloud-based Hardware Security Module)에 대한 설명으로 틀린 것은?
+Question: [이미지]
+Correct_Option: 4 (옵션: 하드웨어가 아닌 소프트웨어적으로만 구현되기 때문에 소프트웨어식 암호 기술에 내재된 보안 취약점을 해결할 수 없다는 것이 주요 단점이다.)
+Answer_description: 클라우드 HSM은 클라우드 사업자가 물리적 HSM 장비를 데이터센터에 설치하고, 고객이 네트워크로 암호 키 생성·저장·운용 기능을 이용하도록 한 서비스입니다. 1번과 2번, 3번 설명은 이러한 특성과 국내 동향을 잘 서술하고 있습니다. 그러나 4번은 ‘하드웨어가 아닌 소프트웨어적으로만 구현된다’고 하는데, 실제로는 FIPS 인증을 받은 전용 하드웨어가 사용되므로 사실과 다릅니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 87
+Big_Question: 다음 내용이 설명하는 기술로 가장 적절한 것은?
+Question: [이미지]
+Correct_Option: 3 (옵션: Mesh Network)
+Answer_description: Mesh Network는 모든 노드가 서로 중계 기능을 수행하여 다중 경로·자가 치유(Self-Healing)를 지원하는 구조입니다. 센서 네트워크나 IoT 환경에서 한 노드 장애에도 통신이 지속되는 특징이 있어, 문제에서 제시된 분산·자율형 네트워크 설명과 가장 잘 들어맞습니다. VLAN·SSN·Modem Network는 이러한 특성을 직접적으로 제공하지 않습니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 88
+Big_Question: 물리적 위협으로 인한 문제에 해당하지 않는 것은?
+Question: [이미지]
+Correct_Option: 4 (옵션: 방화벽 설정의 잘못된 조작으로 인한 네트워크, 서버 보 안 위협)
+Answer_description: 물리적 위협은 화재·홍수·하드웨어 손상·테러 등 물리적인 요인으로 정보자산에 피해를 주는 상황을 의미합니다. 1, 2, 3번은 모두 자연재해나 물리적 파괴를 다루므로 해당됩니다. 4번 방화벽 설정 오류는 논리적(기술적) 보안 위협에 속하므로 물리적 위협으로 분류되지 않습니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 89
+Big_Question: 악성코드의 유형 중 다른 컴퓨터의 취약점을 이용하여 스스 로 전파하거나 메일로 전파되며 스스로를 증식하는 것은?
+Question: [이미지]
+Correct_Option: 1 (옵션: Worm)
+Answer_description: Worm은 네트워크 취약점이나 이메일 등을 통해 스스로 복제하고 전파하여 감염 대상을 넓히는 악성코드 유형입니다. Rogue Ware는 가짜 백신, Adware는 광고 표시 프로그램, Reflection Attack은 증폭형 DDoS 공격 기법이므로 스스로 증식·전파하는 특징과 맞지 않습니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 90
+Big_Question: 다음 설명에 해당하는 공격기법은?
+Question: [이미지]
+Correct_Option: 1 (옵션: Ping of Death)
+Answer_description: Ping of Death는 ICMP 패킷의 크기를 IP 프로토콜 허용 한도(65,535바이트)보다 크게 조작하여 전송, 수신 측 버퍼 오버플로를 유발해 시스템을 다운시키는 서비스 거부(DoS) 공격입니다. Session Hijacking은 세션 탈취, Piggyback Attack은 인증 직후 무단 접속, XSS는 스크립트 삽입 공격으로 문제의 설명과 일치하지 않습니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 91
+Big_Question: 다음 설명에 해당하는 소프트웨어는?
+Question: [이미지]
+Correct_Option: 2 (옵션: 소프트웨어 개발 프레임워크)
+Answer_description: 소프트웨어 개발 프레임워크는 특정 영역의 애플리케이션을 빠르고 일관되게 개발할 수 있도록 핵심 기능과 구조(아키텍처), 재사용 가능한 컴포넌트, 일련의 규칙을 제공하는 뼈대 역할을 합니다. 즉, 전체 애플리케이션의 흐름을 제어(Control Inversion)하고 개발자는 비즈니스 로직에만 집중하도록 지원하므로 문제의 설명에 부합합니다.
+1번은 단순히 여러 프로그램에서 호출해 쓰는 함수 묶음으로, 애플리케이션의 제어 흐름을 담당하지 않습니다.
+3번은 컨테이너 기술로 프로세스 격리·배포 환경을 제공하지만 개발 단계의 구조와 규칙을 정의하지 않습니다.
+4번은 컴파일러 전처리 단계에서 토큰을 추출하는 도구이므로 적용 범위와 목적이 완전히 다릅니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 92
+Big_Question: 소프트웨어 개발 방법론 중 애자일(Agile) 방법론의 특징과 가장 거리가 먼 것은?
+Question: [이미지]
+Correct_Option: 1 (옵션: 각 단계의 결과가 완전히 확인된 후 다음 단계 진행)
+Answer_description: 애자일은 짧은 반복주기(Iteration)를 통해 부분 결과물을 조기에 검토하고, 이해관계자와의 긴밀한 의사소통으로 변화에 즉각 대응하는 개발 방법론입니다. 각 단계의 결과가 완전히 확정된 뒤에 다음 단계로 넘어가는 방식은 순차적·고전적 방법(폭포수 모형 등)에 해당하므로 애자일과 거리가 멉니다.
+2번, 3번, 4번은 모두 애자일의 핵심 가치인 ‘의사소통 강화’ ‘변화 수용’ ‘주기적 계획·조정’에 해당하므로 적절합니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 93
+Big_Question: 대칭 암호 알고리즘과 비대칭 암호 알고리즘에 대한 설명으 로 틀린 것은?
+Question: [이미지]
+Correct_Option: 2 (옵션: 대칭 암호 알고리즘은 비밀키 전달을 위한 키 교환이 필 요하지 않아 암호화 및 복호화의 속도가 빠르다.)
+Answer_description: 대칭키 암호는 발신자·수신자가 동일한 비밀키를 사용하므로 반드시 안전한 키 교환 절차가 필요합니다. 2번의 ‘키 교환이 필요하지 않아 속도가 빠르다’는 설명이 틀렸습니다.
+1번은 비밀키 방식의 연산 구조가 단순해 암·복호가 빠르다는 사실을 올바르게 기술했습니다.
+3번은 공개키 방식이 개인키로 전자서명·인증에 활용된다는 특징을 정확히 설명했습니다.
+4번은 AES, IDEA가 대표적 대칭키 알고리즘인 점이 맞습니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 94
+Big_Question: 두 명의 개발자가 5개월에 걸쳐 10000 라인의 코드를 개발 하였을 때, 월별(man-month) 생산성 측정을 위한 계산 방 식으로 가장 적합한 것은?
+Question: [이미지]
+Correct_Option: 2 (옵션: 10000／(5×2))
+Answer_description: 월별(man-month) 생산성은 전체 개발 규모(LOC)를 투입 인력×기간으로 나눈 값으로 산정합니다.
+투입 인력 2명, 기간 5개월 → 공수 5×2 = 10 man-month
+10000 LOC ÷ 10 man-month = 1000 LOC/man-month
+따라서 2번의 식이 올바른 계산 방식입니다.
+1번은 인원 수를 반영하지 않아 ‘인당’ 생산성이 아닙니다.
+3번은 기간만 고려해도 인원 수를 무시하므로 부적절합니다.
+4번은 식 차원에서 (2×10000)/5와 같이 LOC를 인원수로 두 번 곱해 잘못된 형태입니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 95
+Big_Question: 접근 통제 방법 중 조직 내에서 직무, 직책 등 개인의 역할 에 따라 결정하여 부여하는 접근 정책은?
+Question: [이미지]
+Correct_Option: 1 (옵션: RBAC)
+Answer_description: RBAC(Role-Based Access Control)은 사용자의 직무·직책과 같은 ‘역할(Role)’에 권한을 묶어 관리하고, 사용자는 자신의 역할에 배정된 권한만 행사합니다. 조직 내 역할에 따라 접근 정책을 부여한다는 설명과 일치합니다.
+2번 DAC는 객체 소유자가 임의로 권한을 부여·회수하는 방식입니다.
+3번 MAC는 중앙 관리자가 보안 등급을 강제로 부여·통제하는 강제적 접근통제입니다.
+4번 QAC는 표준화된 용어가 아닙니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 96
+Big_Question: COCOMO(Constructive Cost Model) 모형의 특징이 아닌 것은?
+Question: [이미지]
+Correct_Option: 4 (옵션: 프로젝트 개발유형에 따라 object, dynamic, function의 3가지 모드로 구분한다.)
+Answer_description: COCOMO는 Boehm이 제안한 원시 코드 라인수(LOC)에 기반한 경험적 비용 산정 모델로, 프로젝트 성격에 따라 Organic, Semi-detached, Embedded의 세 가지 개발 유형을 구분합니다. 4번처럼 object, dynamic, function으로 구분한다는 내용은 사실과 다르므로 특징이 아닙니다.
+1번은 산출 결과 단위를 man-month로 표현한다는 점이 맞습니다.
+2번도 Boehm·LOC 기반 모델이라는 특징을 올바르게 기술했습니다.
+3번은 소규모 프로젝트 데이터를 회귀분석해 계수를 도출했다는 배경 설명으로 타당합니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 97
+Big_Question: 각 사용자 인증의 유형에 대한 설명으로 가장 적절하지 않 은 것은?
+Question: [이미지]
+Correct_Option: 3 (옵션: 존재 : 주체는 '그를 대체하는 것'을 보여주며 예시로는 패턴, QR 등이 있다.)
+Answer_description: 국제적으로 통용되는 인증 분류는 지식(knowledge), 소유(possession), 생체/특성(inherence) 또는 행위(behavior) 등입니다. 3번 ‘존재’는 표준 분류가 아니고 예시로 든 패턴·QR은 지식 또는 소유 요소에 가깝습니다.
+1번, 2번, 4번은 각각 지식, 소유, 행위 기반 인증을 정확히 설명하였습니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 98
+Big_Question: 시스템의 사용자가 로그인하여 명령을 내리는 과정에 대한 시스템의 동작 중 다음 설명에 해당하는 것은?
+Question: [이미지]
+Correct_Option: 4 (옵션: Authentication)
+Answer_description: 사용자가 신원을 증명해 시스템이 ‘당신이 누구인지’를 확인하는 절차가 인증(Authentication)입니다. 질문은 로그인 과정에서 시스템이 수행하는 바로 그 단계에 해당합니다.
+1번 Aging은 프로세스 스케줄링에서 기아(Starvation)를 방지하려고 우선순위를 점진적으로 높이는 기법입니다.
+2번 Accounting은 시스템 자원 사용량을 기록·과금하는 기능입니다.
+3번 Authorization은 인증 이후 사용자가 수행 가능한 작업을 결정하는 권한 부여 단계입니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 99
+Big_Question: 다음에서 설명하는 IT 기술은?
+Question: [이미지]
+Correct_Option: 1 (옵션: SDN(Software Defined Networking))
+Answer_description: SDN은 데이터 전달 기능과 제어 기능을 분리해 중앙 컨트롤러가 네트워크를 소프트웨어적으로 프로그래밍·관리할 수 있도록 하는 기술입니다. 문제의 설명(네트워크를 중앙 집중식으로 제어하고 상황에 따라 유연하게 재구성한다는 취지)에 부합합니다.
+2번 NFS는 원격 파일 시스템 프로토콜이며 네트워크 제어 기술이 아닙니다.
+3번 Network Mapper(Nmap)는 포트 스캔·호스트 탐지 도구입니다.
+4번 AOE(Network)라는 공식 기술 분류는 존재하지 않거나 일반적이지 않습니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 100
+Big_Question: 프로젝트 일정 관리 시 사용하는 PERT 차트에 대한 설명 에 해당하는 것은?
+Question: [이미지]
+Correct_Option: 4 (옵션: 작업들 간의 상호 관련성, 결정경로, 경계시간, 자원할당 등을 제시한다.)
+Answer_description: PERT(Program Evaluation and Review Technique) 차트는 네트워크 다이어그램 형태로 작업 간 선후 관계를 노드와 연결선으로 표시하여 경로 길이에 따라 일정 리스크를 분석합니다. 이에 따라 작업들 간의 상호 관련성, 결정(임계) 경로, 여유 시간, 자원 배분까지 시각화할 수 있다는 4번 설명이 정확합니다.
+1·2·3번은 막대 도표(Gantt Chart 또는 Time-line Chart)에 대한 설명으로, PERT의 특성과 구분됩니다.
+Date_information: 2022년 04월
+------------------------
+Question_id: 81
+Big_Question: 소프트웨어 생명주기 모델 중 나선형 모델(Spiral Model)과 관련한 설명으로 틀린 것은??
+Question: [이미지]
+Correct_Option: 2 (옵션: 위험 분석(Risk Analysis)은 반복적인 개발 진행 후 주기 의 마지막 단계에서 최종적으로 한 번 수행해야 한다.)
+Answer_description: 나선형 모델은 계획·위험 분석·개발·고객 평가의 4단계를 나선 구조로 계속 반복하면서 위험을 줄여 가는 위험 중심(Risk-Driven) 생명주기 모델입니다. 따라서 각 반복(iteration)마다 반드시 위험 분석이 수행되며, 마지막 단계에서 한 번만 실시한다는 주장은 모델의 핵심 원리를 무시한 내용입니다. 1번은 위험 관리 관점의 모델이라는 특성을 정확히 설명한 것이므로 옳습니다. 3번은 전체 시스템을 반복적으로 정교화하며 완성해 가는 점증·반복적 특성을 설명하므로 옳습니다. 4번도 요구사항이 불명확하거나 핵심 기술의 위험이 큰 상황에서 적합하다는 적용 조건을 잘 서술하였으므로 옳습니다. 반면 2번은 ‘반복 개발 후 주기의 마지막 단계에서 최종적으로 한 번 수행’이라고 하여 반복마다 이루어지는 위험 분석을 부정하고 있으므로 틀렸습니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 82
+Big_Question: 정보시스템과 관련한 다음 설명에 해당하는 것은?
+Question: [이미지]
+Correct_Option: 1 (옵션: 고가용성 솔루션(HACMP))
+Answer_description: 설명에서 ‘시스템 또는 서비스가 장애를 일으켜도 즉시 대기 시스템으로 전환되어 무중단 서비스를 보장한다’와 같은 고가용성(High Availability) 특성이 강조되었다면, 이는 IBM의 HACMP와 같은 고가용성 클러스터 솔루션을 가리킵니다. HACMP는 장애 감지·자원 이동·서비스 재시작을 자동으로 처리하여 서비스 연속성을 확보합니다. 2번은 단순한 점대점 연결 방식으로 고가용성을 보장하지 못하고, 3번 Stuxnet은 산업제어시스템을 노린 악성코드이며, 4번 루팅은 모바일 기기의 최고 권한 획득 행위를 뜻하므로 고가용성과는 무관합니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 83
+Big_Question: 위조된 매체 접근 제어(MAC) 주소를 지속적으로 네트워크 로 흘려보내, 스위치 MAC 주소 테이블의 저장 기능을 혼란 시켜 더미 허브(Dummy Hub)처럼 작동하게 하는 공격은?
+Question: [이미지]
+Correct_Option: 3 (옵션: Switch Jamming)
+Answer_description: 스위치의 MAC 주소 테이블을 거짓 MAC 주소로 가득 채워 테이블이 더 이상 새로운 항목을 저장하지 못하도록 만들어 버리면, 스위치는 학습 기능을 상실하고 모든 프레임을 포트 전체로 홍수(Flooding)시키는 허브처럼 동작하게 됩니다. 이를 노린 공격이 Switch Jamming입니다. 1번 Parsing은 데이터 구문 분석 행위를, 2번 LAN Tapping은 회선에 물리적으로 접근해 수신하는 행위를, 4번 FTP Flooding은 FTP 서비스를 대량 트래픽으로 마비시키는 것을 의미하므로 문장의 설명과 일치하지 않습니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 84
+Big_Question: 다음 내용이 설명하는 스토리지 시스템은?
+Question: [이미지]
+Correct_Option: 1 (옵션: DAS)
+Answer_description: 직접 연결 스토리지(DAS)는 스토리지를 서버에 SCSI·SAS·SATA 등 블록 단위 인터페이스로 직접 부착하여 네트워크 구간 없이 사용하도록 한 구조입니다. ‘특정 서버에만 종속’, ‘네트워크를 경유하지 않고 고속 I/O’, ‘확장성·공유성 제한’과 같은 특징이 기술되었다면 DAS를 설명한 것입니다. 2번 NAS는 TCP/IP 네트워크를 통해 파일 단위로 공유하는 스토리지이며, 3번 BSA는 일반적인 스토리지 구분에 속하지 않고, 4번 NFC는 근거리 무선 통신 기술로 스토리지 시스템이 아닙니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 85
+Big_Question: 취약점 관리를 위해 일반적으로 수행하는 작업이 아닌 것 은?
+Question: [이미지]
+Correct_Option: 3 (옵션: 중단 프로세스 및 닫힌 포트 위주로 확인)
+Answer_description: 취약점 관리는 공격 가능성이 있는 부분을 찾아 제거하는 활동이므로 실행 중인 서비스·프로세스·열린 포트 등 실제 노출 지점을 집중 점검합니다. ‘중단 프로세스 및 닫힌 포트 위주로 확인’은 이미 비활성화된 요소를 주로 살피겠다는 의미로, 위험 감소에 직접적 효과가 작아 일반적인 취약점 관리 범위에 포함되지 않습니다. 1번 무결성 검사는 시스템 변조 여부 확인, 2번 보안 설정·패치 적용, 4번 불필요 서비스·악성 프로그램 제거는 모두 취약점 관리 핵심 작업입니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 86
+Big_Question: 소프트웨어 생명주기 모델 중 V 모델과 관련한 설명으로 틀 린 것은?
+Question: [이미지]
+Correct_Option: 1 (옵션: 요구 분석 및 설계단계를 거치지 않으며 항상 통합 테스 트를 중심으로 V 형태를 이룬다.)
+Answer_description: V 모델은 요구 분석→시스템 설계→세부 설계 순으로 내려가면서 코딩 후, 세부 설계에 대한 단위 테스트, 시스템 설계에 대한 통합 테스트, 요구 분석에 대한 인수 테스트를 위쪽으로 매칭시켜 ‘V’ 형태를 이루는 생명주기 모델입니다. 따라서 ‘요구 분석 및 설계 단계를 거치지 않는다’거나 ‘항상 통합 테스트만 중심’이라는 1번의 설명은 V 모델 구조와 정면으로 배치되므로 틀렸습니다. 2번은 Perry가 제안하고 각 개발 단계별 대응 테스트를 세분화함으로써 신뢰도를 높인다는 특징을 올바르게 설명합니다. 3번은 폭포수 모델을 변형하여 개발 단계와 검증 단계를 명시적으로 매칭시켰다는 점을 맞게 서술하였고, 4번도 폭포수가 산출물 중심이라면 V 모델은 검증 활동에 중점을 둔다는 비교 설명이 타당합니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 87
+Big_Question: 블루투스(Bluetooth) 공격과 해당 공격에 대한 설명이 올바 르게 연결된 것은?
+Question: [이미지]
+Correct_Option: 3 (옵션: 블루프린팅(BluePrinting) - 블루투스 공격 장치의 검색 활동을 의미)
+Answer_description: BluePrinting은 블루투스 장치를 스캔하여 기기 제조사·모델·펌웨어 버전 등 정보를 식별하는 행동을 의미합니다. 따라서 ‘블루투스 공격 장치의 검색 활동’이라는 설명과 정확히 연결됩니다. 1번 BlueBug는 취약한 AT 명령어를 이용해 원격에서 전화 걸기·문자 송신 등 제어를 가하는 공격이며, 2번 BlueSnarf는 인증 우회를 통해 전화번호부·캘린더 등 데이터를 몰래 읽어들이는 행위입니다. 4번 BlueJacking은 오픈된 블루투스 프로파일(OPP 등)을 이용해 명함·메시지를 일방적으로 전송하는 스팸성 행위를 말하므로 보기의 설명이 서로 바뀌어 있습니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 88
+Big_Question: DoS(Denial of Service) 공격과 관련한 내용으로 틀린 것 은?
+Question: [이미지]
+Correct_Option: 2 (옵션: Smurf 공격은 멀티캐스트(Multicast)를 활용하여 공격 대 상이 네트워크의 임의의 시스템에 패킷을 보내게 만드는 공격이다.)
+Answer_description: Smurf 공격은 공격자가 자신을 피해 시스템의 IP로 위조(스푸핑)하여 네트워크 브로드캐스트 주소로 ICMP Echo Request를 보내 다수 호스트가 동시에 피해 시스템으로 응답하게 해 트래픽을 폭증시키는 방식입니다. 보기 2번은 ‘멀티캐스트’를 사용한다고 했는데 실제로는 브로드캐스트 주소를 이용하므로 기술이 잘못되었습니다. 1번 Ping of Death, 3번 SYN Flooding, 4번 Land 공격은 각각 큰 ICMP 조각화, 3-way 핸드셰이크 남용, 출발지·목적지 주소 동일 설정이라는 특징을 올바르게 설명하고 있습니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 89
+Big_Question: 다음 설명에 해당하는 시스템은?
+Question: [이미지]
+Correct_Option: 3 (옵션: Honeypot)
+Answer_description: 공격자를 유인하기 위해 실제 서비스처럼 꾸미되 실제 업무 데이터는 존재하지 않는 미끼 시스템을 설치해 침입 경로·공격 기법을 분석하는 보안 장치를 ‘허니팟’이라 합니다. 이는 탐지·분석·지연을 목적으로 하며 운영자에게 경보를 제공합니다. 1번 Apache는 웹 서버 소프트웨어, 2번 Hadoop은 대용량 분산 처리 프레임워크, 4번 MapReduce는 그 연산 모델이므로 설명과 맞지 않습니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 90
+Big_Question: 다음이 설명하는 IT 기술은?
+Question: [이미지]
+Correct_Option: 2 (옵션: Docker)
+Answer_description: 도커는 리눅스 커널의 네임스페이스·cgroups 기능을 이용해 하나의 운영체제 위에서 애플리케이션과 그 실행 환경을 컨테이너 단위로 격리·포장하여 배포와 구동을 단순화하는 오픈소스 가상화 플랫폼입니다. 이는 이미지 기반으로 손쉽게 배포·확장할 수 있고, 호스트 OS 공유로 오버헤드가 작다는 점이 특징입니다. 1번 StackGuard는 스택 버퍼 오버플로 방지용 컴파일러 보호 기법, 3번 Cipher Container는 암호 컨테이너 방식 저장 기술, 4번 Scytale는 고대 암호 도구이므로 설명 내용과 일치하지 않습니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 91
+Big_Question: 간트 차트(Gantt Chart)에 대한 설명으로 틀린 것은?
+Question: [이미지]
+Correct_Option: 4 (옵션: 수평 막대의 길이는 각 작업(Task)에 필요한 인원수를 나타낸다.)
+Answer_description: 간트 차트의 막대 길이는 작업이 소요되는 ‘기간’을 표현하며 인원수를 나타내지 않습니다. 그러므로 4번이 틀렸습니다. 1번은 일정 정보를 한눈에 확인할 수 있다는 간트 차트의 대표적 장점을 설명하므로 옳습니다. 2번 역시 간트 차트의 막대를 기준으로 자원 투입 시점을 조정할 수 있어 자원 배치에 활용된다는 점에서 옳습니다. 3번은 CPM(주요 경로법) 네트워크를 작업‧기간 정보로 변환하여 간트 차트를 생성할 수 있으므로 옳습니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 92
+Big_Question: Python 기반의 웹 크롤링(Web Crawling) 프레임워크로 옳 은 것은?
+Question: [이미지]
+Correct_Option: 2 (옵션: Scrapy)
+Answer_description: 2번은 파이썬으로 작성된 오픈소스 크롤링 프레임워크로, 스파이더 작성·Data Pipeline 구성·동시 요청 제어 등 전문적인 웹 수집 기능을 제공합니다. 1번은 광무선 통신 기술이고, 3번은 공인된 프레임워크가 아니며, 4번은 衛星보정 시스템으로 크롤링과 무관하므로 오답입니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 93
+Big_Question: Secure 코딩에서 입력 데이터의 보안 약점과 관련한 설명으 로 틀린 것은?
+Question: [이미지]
+Correct_Option: 4 (옵션: 자원 삽입 : 사용자가 내부 입력 값을 통해 시스템 내에 사용이 불가능한 자원을 지속적으로 입력함으로써 시스 템에 과부하 발생)
+Answer_description: 4번은 ‘자원 삽입’의 의미를 잘못 설명했습니다. 자원 삽입 취약점은 외부 입력이 파일 경로·포트 번호 등 시스템 자원을 선택하게 만들어 비정상 자원 접근을 유발하는 것이지, 시스템에 사용 불가능한 자원을 계속 입력하여 과부하를 주는 형태가 아닙니다. 1번·2번·3번은 각각 SQL, XSS, OS 명령어 삽입 취약점을 정확히 서술하였으므로 맞는 설명입니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 94
+Big_Question: Windows 파일 시스템인 FAT와 비교했을 때의 NTFS의 특 징이 아닌 것은?
+Question: [이미지]
+Correct_Option: 1 (옵션: 보안에 취약)
+Answer_description: NTFS는 ACL, 암호화, 권한 상속 등 고급 보안 기능을 제공하므로 ‘보안에 취약’하다는 1번은 NTFS의 특징이 아닙니다. 대용량 볼륨 처리 효율(2번), 파일 단위 압축 및 저널링으로 인한 안정성(3번), 소용량 매체에서 상대적으로 속도가 떨어질 수 있음(4번)은 NTFS 특징으로 맞습니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 95
+Big_Question: DES는 몇 비트의 암호화 알고리즘인가?
+Question: [이미지]
+Correct_Option: 3 (옵션: 64)
+Answer_description: DES는 64비트 블록 암호 방식입니다. 키 길이는 64비트 중 8비트가 패리티로 사용되어 실질 키는 56비트이지만, 암호 알고리즘 자체는 64비트 블록 단위를 처리하므로 3번이 맞습니다. 나머지 선택지는 블록 길이나 키 길이가 맞지 않아 오답입니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 96
+Big_Question: 리눅스에서 생성된 파일 권한이 644일 경우 umask 값은?
+Question: [이미지]
+Correct_Option: 1 (옵션: 022)
+Answer_description: 리눅스의 일반 파일은 기본 권한 666(rw-rw-rw-)에서 umask를 빼서 최종 권한을 결정합니다. 결과가 644(rw-r--r--)이면 666-umask=644이므로 umask는 022입니다. 2번·3번·4번은 이 계산이 성립하지 않습니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 97
+Big_Question: 다음 내용이 설명하는 로그 파일은?
+Question: [이미지]
+Correct_Option: 4 (옵션: wtmp)
+Answer_description: wtmp는 사용자의 로그인·로그아웃, 시스템 부팅·재부팅 기록을 이진 형식으로 저장해 회계나 감사를 지원합니다. 선택지의 다른 항목은 대표적인 시스템 로그인 이력 파일이 아니므로 해당 설명과 일치하지 않습니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 98
+Big_Question: 상향식 비용 산정 기법 중 LOC(원시 코드 라인 수) 기법에 서 예측치를 구하기 위해 사용하는 항목이 아닌 것은?
+Question: [이미지]
+Correct_Option: 4 (옵션: 모형치)
+Answer_description: LOC 산정에서는 낙관치(O), 비관치(P), 기대치(E)를 이용해 예측치를 구합니다(E=(O+4M+P)/6). ‘모형치’라는 항목은 사용되지 않으므로 4번이 해당 기법과 관련이 없습니다. 1‧2‧3번은 세 점 추정에 필요한 요소로 맞습니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 99
+Big_Question: OSI 7 Layer 전 계층의 프로토콜과 패킷 내부의 콘텐츠를 파악하여 침입 시도, 해킹 등을 탐지하고 트래픽을 조정하 기 위한 패킷 분석 기술은?
+Question: [이미지]
+Correct_Option: 4 (옵션: DPI(Deep Packet Inspection))
+Answer_description: DPI는 패킷 헤더와 페이로드를 모두 분석해 애플리케이션·콘텐츠 수준까지 검사하여 침입 탐지·정책 적용·트래픽 제어를 수행합니다. 다른 선택지는 해당 기능을 지칭하는 표준 용어가 아니거나 기술 범위가 다르므로 DPI가 맞습니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 100
+Big_Question: 소프트웨어 개발 방법론의 테일러링(Tailoring)과 관련한 설명으로 틀린 것은?
+Question: [이미지]
+Correct_Option: 1 (옵션: 프로젝트 수행 시 예상되는 변화를 배제하고 신속히 진 행하여야 한다.)
+Answer_description: 테일러링은 프로젝트 특성·환경·위험 요인을 고려해 프로세스·산출물·기법을 조정하여 최적화하는 활동입니다. 예상 변화를 배제하고 신속 진행만을 강조하는 1번은 테일러링의 취지를 부정하므로 틀렸습니다. 2번·3번·4번은 각각 절차‧위험‧기술 측면에서 테일러링의 목적을 올바르게 설명합니다.
+Date_information: 2022년 03월
+------------------------
+Question_id: 81
+Big_Question: 침입탐지 시스템(IDS : Intrusion Detection System)과 관련 한 설명으로 틀린 것은?
+Question: [이미지]
+Correct_Option: 1 (옵션: 이상 탐지 기법(Anomaly Detection)은 Signature Base 나 Knowledge Base라고도 불리며 이미 발견되고 정립 된 공격 패턴을 입력해두었다가 탐지 및 차단한다.)
+Answer_description: ①은 이상 탐지(Anomaly Detection)과 서명 기반(Signature Based)을 혼동하였습니다. 이상 탐지는 정상 트래픽의 통계-행동 패턴을 학습한 뒤 일정 편차를 벗어나면 공격으로 의심하는 방식이며, 서명 기반은 이미 알려진 공격 패턴(시그니처)을 데이터베이스에 저장해 두었다가 일치 여부를 검사하므로 ‘Signature Base’ 혹은 ‘Knowledge Base’라고 불립니다. ② HIDS는 호스트의 시스템 콜, 로그, 사용자 활동 등을 모니터링해 어떤 계정이 어떤 작업을 했는지 추적하므로 옳습니다. ③ Snort는 트래픽을 캡처하여 시그니처를 비교·분석하는 대표적인 NIDS로 맞습니다. ④ DMZ는 외부와 내부망 사이에서 서비스 서버를 보호하기 위한 구간으로, 침입 탐지를 위해 IDS를 설치하는 것이 일반적이므로 옳습니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 82
+Big_Question: 정보 시스템 내에서 어떤 주체가 특정 개체에 접근하려 할 때 양쪽의 보안 레이블(Security Label)에 기초하여 높은 보 안 수준을 요구하는 정보(객체)가 낮은 보안 수준의 주체에 게 노출되지 않도록 하는 접근 제어 방법은?
+Question: [이미지]
+Correct_Option: 1 (옵션: Mandatory Access Control)
+Answer_description: 주체와 객체의 보안 등급을 강제적으로 비교하여 낮은 등급 주체에게 높은 등급 객체가 노출되지 않도록 하는 방식은 강제적 접근 통제(Mandatory Access Control, MAC)입니다. MAC은 관리자가 부여한 보안 레이블에 따라 시스템이 일괄적으로 접근을 허용·거부하므로 보안 요구 수준이 높은 환경에 적합합니다. 나머지 ②,③,④는 사용자가 임의 설정하거나(Discretionary) 특정 용어에 맞추어 설명한 것들로, 문제에서 서술한 ‘보안 레이블 기반 강제 정책’과 일치하지 않습니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 83
+Big_Question: 구글의 구글 브레인 팀이 제작하여 공개한 기계 학습 (Machine Leaming)을 위한 오픈소스 소프트웨어 라이브러 리는?
+Question: [이미지]
+Correct_Option: 4 (옵션: 텐서플로(TensorFlow))
+Answer_description: 구글 브레인 팀이 공개한 오픈소스 기계 학습 라이브러리는 TensorFlow입니다. ① Tajo는 국내 개발 분산 SQL엔진, ② One Seg은 지상파 DMB 서비스, ③ Foursquare는 위치 기반 SNS 서비스이므로 모두 해당되지 않습니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 84
+Big_Question: 국내 IT 서비스 경쟁력 강화를 목표로 개발되었으며 인프라 제어 및 관리 환경, 실행 환경, 개발 환경, 서비스 환경, 운 영환경으로 구성되어 있는 개방형 클라우드 컴퓨팅 플랫폼 은?
+Question: [이미지]
+Correct_Option: 2 (옵션: PaaS-TA)
+Answer_description: 국내 IT 서비스 경쟁력 강화를 목표로 개발된 개방형 클라우드 컴퓨팅 플랫폼은 PaaS-TA입니다. PaaS-TA는 인프라, 실행, 개발, 서비스, 운영 환경을 통합 제공하여 국산 오픈 소스 PaaS로 자리매김하였습니다. ①,③,④는 해당 특징과 무관한 선택지입니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 85
+Big_Question: 정보 보안을 위한 접근 제어(Access Control)과 관련한 설 명으로 틀린 것은?
+Question: [이미지]
+Correct_Option: 3 (옵션: DBMS에 보안 정책을 적용하는 도구인 XDMCP를 통해 데이터베이스에 대한 접근제어를 수행할 수 있다.)
+Answer_description: ③ XDMCP는 X Display Manager Control Protocol로, 원격 X 윈도 세션 접속용 프로토콜입니다. DBMS 보안 정책을 적용하거나 접근 제어를 수행하는 도구가 아니므로 설명이 틀렸습니다. ① 접근 제어의 정의, ② IP·포트 기반 제어가 기본 수단이라는 설명, ④ 관리 인터페이스와 ACL을 통한 네트워크 장비의 IP 접근 제어 모두 옳습니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 86
+Big_Question: 소프트웨어 개발 프레임워크와 관련한 설명으로 틀린 것은?
+Question: [이미지]
+Correct_Option: 3 (옵션: 라이브러리와 달리 사용자 코드가 직접호출하여 사용하 기 때문에 소프트웨어 개발프레임워크가 직접 코드의 흐 름을 제어할수 없다.)
+Answer_description: ③은 프레임워크의 제어 흐름 특성을 반대로 서술했습니다. 라이브러리는 개발자가 호출하지만, 프레임워크는 ‘제어의 역전(Inversion of Control)’ 원리에 따라 프레임워크가 애플리케이션 코드를 호출함으로써 전체 흐름을 주도합니다. 따라서 ‘직접 호출하기 때문에 흐름을 제어할 수 없다’는 내용은 틀렸습니다. ①,②,④는 재사용성·반복코드 감소·생산성 및 유지보수성 향상 등 프레임워크의 올바른 특징을 설명하고 있습니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 87
+Big_Question: 물리적 배치와 상관없이 논리적으로 LAN을구성하여 Broadcast Domain을 구분할 수있게 해주는 기술로 접속된 장비들의 성능향상 및 보안성 증대 효과가 있는 것은?
+Question: [이미지]
+Correct_Option: 1 (옵션: VLAN)
+Answer_description: 논리적으로 LAN을 분리하여 서로 다른 Broadcast Domain을 구성하고 성능과 보안을 향상시키는 기술은 VLAN(Virtual LAN)입니다. STP는 루프 방지 프로토콜, L2AN은 일반적으로 쓰이지 않는 용어, ARP는 주소 결정 프로토콜로 문제의 설명과 일치하지 않습니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 88
+Big_Question: SQL Injection 공격과 관련한 설명으로 틀린것은?
+Question: [이미지]
+Correct_Option: 3 (옵션: DBMS의 종류와 관계없이 SQL Injection공격 기법은 모 두 동일하다.)
+Answer_description: ③ ‘DBMS 종류와 관계없이 SQL Injection 기법은 모두 동일하다’는 내용이 틀립니다. SQL 문법과 함수, 주석 표기 방식 등이 DBMS마다 다르므로 공격 구문도 DBMS 종류(Oracle, MySQL, MSSQL 등)에 따라 변형됩니다. ① SQL 구문 삽입, ② 주로 웹-DB 연동 구간 발생, ④ 사용자 입력값을 이용한 로그인 등에서 공격 가능하다는 설명은 모두 맞습니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 89
+Big_Question: 비대칭 암호화 방식으로 소수를 활용한암호화 알고리즘은?
+Question: [이미지]
+Correct_Option: 4 (옵션: RSA)
+Answer_description: 소수의 곱을 이용한 공개키 기반의 비대칭 암호 알고리즘은 RSA입니다. DES와 AES는 대칭키, SMT는 일반적으로 알려진 암호 알고리즘이 아닙니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 90
+Big_Question: 다음에서 설명하는 IT 스토리지 기술은?
+Question: [이미지]
+Correct_Option: 1 (옵션: Software Defined Storage)
+Answer_description: 문제에서 설명한 기능과 명칭(Software Defined Storage, SDS)에 부합하는 것은 ①입니다. SDS는 스토리지를 하드웨어 의존성에서 분리해 소프트웨어로 정의·제어함으로써 가상화, 자동화, 확장성을 제공합니다. 나머지 선택지는 업계 표준 용어가 아니거나 해당 개념과 일치하지 않습니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 91
+Big_Question: Cocomo model 중 기관 내부에서 개발된 중소규모의 소프 트웨어로 일괄 자료 처리나 과학기술계산용, 비즈니스 자료 처리용으로 5만 라인이하의 소프트웨어를 개발하는 유형은?
+Question: [이미지]
+Correct_Option: 2 (옵션: Organic)
+Answer_description: COCOMO의 Organic 유형은 개발 조직이 유사 경험을 다수 보유하고 있으며, 크기가 5만 SLOC 이하인 비교적 단순·중소형 응용을 대상으로 합니다. 개발 인력 간 의사소통이 원활하고 요구사항이 안정적이라는 전제가 있으므로 비용 산정 계수(노력 계수 2.4, 지수 1.05 등)가 가장 낮게 책정됩니다.
+1) Embedded: 실시간 제어·임베디드 시스템과 같이 복잡하고 엄격한 제약 조건을 갖는 대규모 프로젝트에 적용되며 노력 계수가 가장 높습니다.
+3) Semi-detached: 개발자와 사용자 경험이 중간 정도이고, 규모가 중간(5만~30만 SLOC)인 시스템에 적합합니다.
+4) Semi-embedded: COCOMO 공식 분류에는 존재하지 않는 항목으로 오답입니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 92
+Big_Question: 다음 내용이 설명하는 것은?
+Question: [이미지]
+Correct_Option: 2 (옵션: Ransomware)
+Answer_description: 랜섬웨어는 시스템 또는 데이터를 암호화·잠금한 후 금전을 요구하는 악성코드로, 감염 시 사용자 파일 접근이 차단되고 복호화 키 제공을 조건으로 몸값(ransom)을 요구합니다.
+1) Format String: 서식 문자열 취약점을 이용한 메모리 조작 공격 기법입니다.
+3) Buffer overflow: 경계 검사 미흡으로 버퍼 영역을 초과 기록해 권한 상승 등을 유발하는 취약점입니다.
+4) Adware: 광고 노출을 주기적으로 수행하는 소프트웨어로, 금전 요구보다는 광고 수익이 목적입니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 93
+Big_Question: 생명주기 모형 중 가장 오래된 모형으로 많은적용 사례가 있지만 요구사항의 변경이어렵고 각 단계의 결과가 확인 되 어야 다음단계로 넘어갈 수 있는 선형 순차적, 고전적생명 주기 모형이라고도 하는 것은?
+Question: [이미지]
+Correct_Option: 1 (옵션: Waterfall Model)
+Answer_description: 선형 순차적 생명주기 모형(워터폴)은 분석→설계→구현→시험→운영 유지보수 단계가 일직선으로 진행됩니다. 단계 결과가 검증되어야 다음 단계로 넘어가므로 요구 변경 대응이 어렵고, 초기 요구 정의가 중요합니다.
+2) Prototype: 시제품을 통해 요구사항을 점진적으로 확정하는 반복적 모형입니다.
+3) COCOMO: 비용 산정 모델이지 생명주기 모형이 아닙니다.
+4) Spiral: 위험 분석을 포함한 반복적·점증적 모형입니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 94
+Big_Question: 소프트웨어 생명주기 모형 중 Spiral Model에 대한 설명으 로 틀린 것은?
+Question: [이미지]
+Correct_Option: 4 (옵션: 계획, 설계, 개발, 평가의 개발 주기가 한번만 수행된다.)
+Answer_description: 스파이럴 모형은 하나의 나선을 한 바퀴 돌 때마다 계획→위험 분석→공학적 개발→고객 평가 순서를 거치며, 나선을 여러 번 반복해 점진적으로 완성도를 높입니다. 따라서 4번의 ‘개발 주기가 한 번만 수행된다’는 설명이 잘못되었습니다. 1, 2, 3번은 모두 실제 특징과 일치합니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 95
+Big_Question: 특정 사이트에 매우 많은 ICMP Echo를 보내면, 이에 대한 응답(Respond)을 하기 위해 시스템 자원을 모두 사용해버 려 시스템이 정상적으로 동작하지 못하도록 하는 공격방법 은?
+Question: [이미지]
+Correct_Option: 2 (옵션: Ping Flood)
+Answer_description: Ping Flood는 공격자가 대량의 ICMP Echo Request를 전송해 대상 장비가 Echo Reply 처리에 자원을 소모하도록 하여 서비스 거부 상태를 유발합니다. 흔히 DoS 공격의 하나로 분류됩니다.
+1) RBAC: 권한 관리를 역할 기반으로 수행하는 접근 통제 모델입니다.
+3) Brute-Force: 모든 가능한 값을 대입해 암호를 찾아내는 공격 방식입니다.
+4) Trojan Horse: 정상 프로그램으로 위장해 침투한 후 내부에서 악성 행위를 수행하는 소프트웨어입니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 96
+Big_Question: TCP/IP 기반 네트워크에서 동작하는 발행-구독 기반의 메 시징 프로토콜로 최근 IoT 환경에서 자주 사용되고 있는 프 로토콜은?
+Question: [이미지]
+Correct_Option: 2 (옵션: MQTT)
+Answer_description: MQTT는 경량 Publish/Subscribe 구조를 채택한 TCP/IP 기반 메시징 프로토콜로, 헤더가 작고 네트워크·전력 소모가 적어 IoT 센서·모바일 환경에서 널리 사용됩니다.
+1) MLFQ: CPU 스케줄링 알고리즘(다단계 피드백 큐)입니다.
+3) Zigbee: 802.15.4 기반 저전력 무선 통신 규격이지 메시지 브로커 프로토콜은 아닙니다.
+4) MTSP: Mobile Task Scheduling Problem 등으로 쓰이며 네트워크 프로토콜이 아닙니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 97
+Big_Question: 시스템이 몇 대가 되어도 하나의 시스템에서 인증에 성공하 면 다른 시스템에 대한 접근권한도 얻는 시스템을 의미하는 것은?
+Question: [이미지]
+Correct_Option: 3 (옵션: SSO)
+Answer_description: SSO(Single Sign-On)는 사용자가 한 번 인증되면 연동된 여러 시스템이나 서비스에 추가 로그인 없이 접근하도록 해 주는 통합 인증 메커니즘입니다. 중앙 인증 서버가 토큰·세션 정보를 공유해 사용자 편의성과 관리성을 높입니다.
+1) SOS: Save Our Souls 등 다른 의미를 갖는 용어입니다.
+2) SBO: 일반적으로 사용되지 않는 약어입니다.
+4) SOA: 서비스 지향 아키텍처로, 시스템 통합 설계 개념입니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 98
+Big_Question: 시스템에 저장되는 패스워드들은 Hash 또는 암호화 알고리 즘의 결과 값으로 저장된다. 이때 암호공격을 막기 위해 똑 같은 패스워드들이 다른 암호 값으로 저장되도록 추가되는 값을 의미하는 것은?
+Question: [이미지]
+Correct_Option: 4 (옵션: Salt)
+Answer_description: Salt는 동일한 평문 패스워드라도 해시 결과를 다르게 하기 위해 난수를 추가해 해시 입력값을 확장하는 기술입니다. 이를 통해 사전 공격과 레인보우 테이블 공격을 크게 어렵게 만듭니다.
+1) Pass flag: 관련 용어가 아닙니다.
+2) Bucket: 해시 테이블에서 충돌 항목을 저장하는 자료구조 등을 의미합니다.
+3) Opcode: 명령어 코드로, 패스워드 저장과 직접적 관련이 없습니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 99
+Big_Question: S/W 각 기능의 원시 코드 라인수의 비관치, 낙관치, 기대치 를 측정하여 예측치를 구하고 이를 이용하여 비용을 산정하 는 기법은?
+Question: [이미지]
+Correct_Option: 4 (옵션: LOC기법)
+Answer_description: LOC(Line of Code) 기법은 기능별 원시코드 라인 수의 비관치, 낙관치, 기대치를 구하고 가중 평균을 통해 예측치를 산출한 뒤, 과거 데이터(인·월당 생산성)와 곱해 노력을 추정합니다. 간단하고 직관적이지만 언어·개발환경 차이를 충분히 반영하기 어렵다는 한계가 있습니다.
+1) Effort Per Task: 작업 단위별 인력·기간을 산정하는 방식으로 LOC와는 구분됩니다.
+2) 전문가 감정: 경험 많은 전문가의 주관적 견적을 취합하는 방법입니다.
+3) 델파이: 익명 전문가들이 반복적 피드백을 통해 견적을 수렴시키는 방법입니다.
+Date_information: 2021년 08월
+------------------------
+Question_id: 100
+Big_Question: 오픈소스 웹 애플리케이션 보안 프로젝트로서 주로 웹을 통한 정보 유출, 악성 파일 및 스크립트, 보안 취약점 등을 연구하는 곳은?
+Question: [이미지]
+Correct_Option: 2 (옵션: OWASP)
+Answer_description: OWASP(Open Web Application Security Project)는 오픈소스 기반 비영리 단체로, 웹 애플리케이션 보안 취약점 연구·가이드라인·도구(예: ZAP, ASVS)를 제공하여 개발자와 보안 담당자의 실무 적용을 지원합니다.
+1) WWW: 월드와이드웹 일반 명칭입니다.
+3) WBSEC: 공신력 있는 보안 단체로 등록된 명칭이 아닙니다.
+4) ITU: 국제전기통신연합으로, 주 활동 분야는 전기통신 규격·표준화입니다.
+Date_information: 2021년 08월
+------------------------

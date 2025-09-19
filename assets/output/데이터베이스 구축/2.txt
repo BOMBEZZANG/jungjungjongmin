@@ -1,0 +1,198 @@
+1. 정규화와 정규형  
+   - 목적: 데이터 중복‧이상 현상 제거, 무손실 분해·정보 보존, 설계 일관성 확보.  
+   - 핵심 단계  
+     • 1NF: 모든 속성이 원자 값(반복/다중값 금지).  
+     • 2NF: 부분 함수 종속 제거(기본키의 일부분이 결정자가 되는 종속 제거).  
+     • 3NF: 이행 함수 종속 제거(비주요 속성이 또 다른 비주요 속성의 결정자가 되지 못함).  
+     • BCNF: 모든 함수 종속 X→Y에서 결정자 X가 반드시 후보키(결정자가 후보키가 아닌 종속 제거).  
+     • 4NF: 다치 종속 제거.  
+     • 5NF(PJ/NF): 후보키를 통하지 않는 모든 조인 종속 제거 → 무손실 재조인 보장.  
+   - 실무 체크: 설계 완료 뒤 정규화 수준을 점검하고, 성능 문제 시 역정규화(중복 허용)로 절충.  
+   관련 문제:  
+   - 2022년 04월, Question_id: 41  
+   - 2022년 03월, Question_id: 50  
+   - 2022년 03월, Question_id: 43  
+   - 2021년 08월, Question_id: 59  
+   - 2021년 05월, Question_id: 55  
+   - 2021년 05월, Question_id: 59  
+   - 2021년 05월, Question_id: 60  
+   - 2021년 03월, Question_id: 48  
+   - 2021년 03월, Question_id: 55  
+---  
+2. 키 설계와 무결성 제약  
+   - 키 종류  
+     • 슈퍼키: 튜플 유일 식별(최소성 요구 없음).  
+     • 후보키: 슈퍼키 중 최소성까지 만족(유일성+최소성).  
+     • 기본키: 후보키 중 선택된 대표 키, NULL·중복 불가.  
+     • 외래키: 다른 릴레이션의 기본키 참조, 참조 무결성 유지.  
+   - 무결성 규정  
+     • 개체 무결성: 기본키는 NULL 불가, 릴레이션 내 유일.  
+     • 참조 무결성: 외래키 값은 참조 릴레이션 기본키 값이거나 NULL.  
+   - 설계 팁: 후보키를 먼저 식별 → 기본키 선택 → 외래키 정의 시 ON DELETE/UPDATE 옵션으로 연쇄‧제한 규칙 결정.  
+   관련 문제:  
+   - 2022년 04월, Question_id: 53  
+   - 2022년 04월, Question_id: 58  
+   - 2022년 03월, Question_id: 45  
+   - 2021년 08월, Question_id: 45  
+   - 2021년 05월, Question_id: 48  
+   - 2021년 03월, Question_id: 49  
+---  
+3. 릴레이션 구조와 기본 용어  
+   - 튜플(Tuple): 행, 순서 없음.  
+   - 애트리뷰트(Attribute): 열, 순서 없음, 각 열은 도메인에 속한 원자 값.  
+   - 차수(Degree): 애트리뷰트 개수.  
+   - 카디널리티(Cardinality): 튜플 개수.  
+   - 도메인(Domain): 속성이 가질 수 있는 값들의 집합.  
+   - 카티션 프로덕트: R×S ⇒ 새 릴레이션 차수 = 합, 카디널리티 = 곱.  
+   - 설계 유의: 릴레이션·속성·튜플 모두 ‘집합 성질(순서·중복 없음)’을 전제로 질의를 작성한다.  
+   관련 문제:  
+   - 2022년 04월, Question_id: 49  
+   - 2022년 04월, Question_id: 59  
+   - 2022년 03월, Question_id: 47  
+   - 2021년 05월, Question_id: 53  
+   - 2021년 05월, Question_id: 54  
+   - 2021년 05월, Question_id: 52  
+   - 2021년 05월, Question_id: 56  
+   - 2021년 03월, Question_id: 44  
+   - 2021년 08월, Question_id: 43  
+---  
+4. E-R 모델과 개념적 설계  
+   - 요소 및 표기  
+     • 개체(Entity): 사각형.  
+     • 속성(Attribute): 타원, 다중값 속성은 이중 타원, 키 속성 밑줄, 파생 속성 점선 타원.  
+     • 관계(Relationship): 마름모, 연결선(Line)으로 개체와 연결.  
+   - 설계 단계: 요구 분석 → E-R 다이어그램 작성 → 개념 스키마 산출(시스템 독립적).  
+   - 다중값·파생 속성은 별도 엔터티 또는 칼럼으로 변환 시 주의.  
+   관련 문제:  
+   - 2022년 03월, Question_id: 44  
+   - 2022년 04월, Question_id: 54  
+   - 2021년 05월, Question_id: 57  
+   - 2021년 05월, Question_id: 60  
+   - 2021년 03월, Question_id: 42  
+---  
+5. 트랜잭션의 ACID 특성과 상태 관리  
+   - ACID  
+     • Atomicity: 전부 수행 또는 전부 미수행.  
+     • Consistency: 트랜잭션 전후 DB 제약조건 유지.  
+     • Isolation: 병행 실행 중 간섭 금지.  
+     • Durability: Commit 후 결과 영구 보존.  
+   - 상태 변화: Active → Partially Committed → Committed / Aborted(Failed 후 Rollback).  
+   - 복구 연산  
+     • COMMIT: 성공 반영, 로그 플러시.  
+     • ROLLBACK/ABORT: 실패 시 변경 내용 취소.  
+     • Recovery: 로그·백업을 이용해 장애 후 일관성 회복.  
+   관련 문제:  
+   - 2022년 04월, Question_id: 42  
+   - 2022년 04월, Question_id: 51  
+   - 2022년 03월, Question_id: 55  
+   - 2021년 08월, Question_id: 42  
+   - 2021년 08월, Question_id: 56  
+   - 2021년 05월, Question_id: 58  
+   - 2021년 03월, Question_id: 59  
+   - 2021년 03월, Question_id: 45  
+---  
+6. 병행제어 기법과 로킹 그라뉼러리티  
+   - 목적: 동시성 향상과 일관성 유지(직렬가능성).  
+   - 로킹  
+     • 로킹 단위(Page·레코드·필드).  
+     • 단위가 클수록 로크 수↓, 오버헤드↓, 병행성↓.  
+     • 단위가 작을수록 반대.  
+   - 직렬화 방법  
+     • 2단계 로킹(2PL) : 확장·수축 단계.  
+     • 타임스탬프 기법: 트랜잭션 시작 시점으로 순서 고정.  
+     • 낙관적 검증(Validation) 등.  
+   - 교착상태 예방: 타임아웃, Wait-Die, Wound-Wait 등.  
+   관련 문제:  
+   - 2021년 08월, Question_id: 51  
+   - 2021년 03월, Question_id: 46  
+   - 2021년 08월, Question_id: 58  
+   - 2021년 05월, Question_id: 49  
+   - 2022년 03월, Question_id: 60  
+---  
+7. SQL 언어 분류와 권한 제어  
+   - DDL: CREATE, ALTER, DROP – 객체 정의/변경/삭제.  
+   - DML: SELECT, INSERT, UPDATE, DELETE – 데이터 조작.  
+   - DCL: GRANT, REVOKE – 권한 부여·회수; COMMIT/ROLLBACK은 TCL로 분리하기도 함.  
+   - 권한 부여 구문: GRANT <권한> ON <객체> TO <사용자>; 예) GRANT CREATE TABLE TO PARK;  
+   - 권한 회수 구문: REVOKE <권한> ON <객체> FROM <사용자>;  
+   관련 문제:  
+   - 2022년 04월, Question_id: 47  
+   - 2022년 04월, Question_id: 52  
+   - 2022년 04월, Question_id: 60  
+   - 2022년 03월, Question_id: 52  
+   - 2021년 03월, Question_id: 56  
+   - 2021년 03월, Question_id: 52  
+   - 2021년 05월, Question_id: 45  
+---  
+8. SQL 데이터 조작 및 질의 작성 패턴  
+   - SELECT  
+     • DISTINCT는 SELECT 바로 뒤에서 중복 제거.  
+     • LIKE ‘%문자%’, BETWEEN a AND b(포함 범위).  
+     • ORDER BY 컬럼 [ASC|DESC] – 정렬.  
+     • GROUP BY … HAVING 조건 – 그룹 필터.  
+   - JOIN: INNER(기본), NATURAL, USING, ON-조건.  
+   - UPDATE … SET 컬럼=값 WHERE 조건;  
+   - DELETE FROM 테이블 WHERE 조건(WHERE 생략 시 모든 튜플 삭제, DROP TABLE과는 다름).  
+   - NULL 비교: IS NULL / IS NOT NULL.  
+   - 서브쿼리와 집합 연산(UNION, INTERSECT, MINUS) 사용 시 결과 튜플 수·중복 여부 주의.  
+   관련 문제:  
+   - 2022년 04월, Question_id: 44  
+   - 2022년 04월, Question_id: 57  
+   - 2022년 03월, Question_id: 42  
+   - 2022년 03월, Question_id: 54  
+   - 2022년 03월, Question_id: 55  
+   - 2022년 03월, Question_id: 49  
+   - 2021년 05월, Question_id: 55  
+   - 2021년 05월, Question_id: 43  
+   - 2021년 08월, Question_id: 48  
+   - 2021년 05월, Question_id: 50  
+   - 2021년 03월, Question_id: 41  
+   - 2021년 05월, Question_id: 46  
+   - 2021년 05월, Question_id: 57  
+---  
+9. 뷰(View)의 특징과 관리  
+   - 정의: SELECT 문만 시스템 카탈로그에 저장된 가상 테이블(데이터 미보관).  
+   - 장점: 논리적 독립성, 보안·접근제한, 복잡 질의 단순화, 중첩 뷰 정의 가능.  
+   - 제한: 집계·GROUP BY, DISTINCT, 조인 포함 시 삽입·갱신·삭제 제약.  
+   - DROP VIEW [CASCADE]; – 기반 뷰 삭제 시 종속 뷰도 함께 제거.  
+   관련 문제:  
+   - 2022년 04월, Question_id: 50  
+   - 2022년 03월, Question_id: 48  
+   - 2022년 03월, Question_id: 59  
+   - 2021년 03월, Question_id: 47  
+   - 2021년 05월, Question_id: 44  
+---  
+10. 인덱스(Index)의 개념과 활용  
+   - 별도 저장 구조(B-Tree 등)로 키 → 데이터 위치 매핑, 검색 속도 향상.  
+   - 생성/삭제 구문: CREATE INDEX, DROP INDEX.  
+   - 자동·수동 생성 모두 가능, 테이블 삭제 시 관련 인덱스 자동 제거.  
+   - 과도한 인덱스는 DML 성능 저하·공간 증가, 선택도 높은 컬럼에만 생성.  
+   관련 문제:  
+   - 2022년 04월, Question_id: 45  
+   - 2021년 03월, Question_id: 56  
+   - 2021년 05월, Question_id: 50  
+---  
+11. 물리적 설계·저장 구조·시스템 카탈로그  
+   - 물리적 설계 작업: 저장 레코드 양식, 레코드 집중(클러스터링) 분석, 접근 경로·파일 조직, 디스크 공간·I/O 성능 최적화.  
+   - 논리 설계 단계에서는 스키마 평가·정제, 트랜잭션 인터페이스 정의.  
+   - 시스템 카탈로그/데이터 사전: DB 객체·사용자·권한 등 메타데이터 저장, DBMS가 자동 생성·유지(일반 사용자는 직접 수정 불가).  
+   관련 문제:  
+   - 2022년 04월, Question_id: 46  
+   - 2022년 03월, Question_id: 41  
+   - 2021년 08월, Question_id: 44  
+   - 2021년 03월, Question_id: 43  
+   - 2021년 05월, Question_id: 47  
+   - 2022년 04월, Question_id: 48  
+   - 2021년 05월, Question_id: 42  
+   - 2021년 03월, Question_id: 50  
+---  
+12. 분산 데이터베이스와 파티셔닝  
+   - 핵심 개념: 물리적 분산 + 논리적 통합; 사용자에게는 분산 여부를 숨기는 분산 투명성 필요.  
+   - 구성 요소: 분산 DBMS, 질의/트랜잭션 처리기, 통신 네트워크 등.  
+   - 수평 파티셔닝 기법: 라운드-로빈, 범위, 해시(예측 분할은 표준 용어 아님).  
+   - 장단점: 지역 자율성·성능↑ vs 설계·운영 복잡도↑, 장애 회복 어려움.  
+   관련 문제:  
+   - 2022년 04월, Question_id: 43  
+   - 2022년 03월, Question_id: 58  
+   - 2021년 05월, Question_id: 41  
+---

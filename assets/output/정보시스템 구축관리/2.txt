@@ -1,0 +1,125 @@
+1. 정보보안 3요소(CIA Triad)의 핵심
+   - 기밀성(Confidentiality): 인가되지 않은 주체에게 정보가 노출되지 않도록 보호. 암호화·접근통제로 달성.  
+   - 무결성(Integrity): 정보가 인가되지 않은 방식으로 변경·파괴되지 않도록 보장. 해시, 전자서명, 접근권한 관리로 구현.  
+   - 가용성(Availability): 인가된 사용자가 필요할 때 정보와 서비스를 이용할 수 있도록 유지. 장애 대비(이중화·백업), DoS 대응이 포함.  
+   - ‘휘발성(Volatility)’은 저장 매체 특성일 뿐 CIA 요소가 아님에 유의.  
+   관련 문제:  
+   - 2022년 04월, Question_id: 81  
+   - 2021년 03월, Question_id: 98  
+---
+2. 접근통제 정책과 구현
+   - DAC(Discretionary AC): 객체 소유자가 권한을 임의 부여·회수. 유연하나 권한 전파 위험.  
+   - MAC(Mandatory AC): 주체·객체 보안 레이블을 시스템이 강제 비교. ‘높은 등급 읽기 금지/낮은 등급 쓰기 금지’로 기밀성 극대화.  
+   - RBAC(Role-Based AC): 직무·역할 단위로 권한 묶음 관리. 조직 변경 시 권한 관리가 단순.  
+   - 접근제어 유틸리티 예시: tcp wrapper – /etc/hosts.allow, /etc/hosts.deny 규칙으로 서비스 접속 허용/차단.  
+   - 잘못된 예: XDMCP는 X-윈도 원격 로그인 프로토콜로 DB 접근제어 도구가 아님.  
+   관련 문제:  
+   - 2022년 04월, Question_id: 95  
+   - 2022년 04월, Question_id: 82  
+   - 2021년 08월, Question_id: 82  
+   - 2021년 08월, Question_id: 85  
+   - 2021년 03월, Question_id: 85  
+---
+3. 소프트웨어 생명주기 모델 비교
+   - Waterfall: 단계 선형 진행, 상위 산출물 확정 후 다음 단계. 요구 변경 대응 어려움.  
+   - V-Model: 개발 단계와 대응 시험 단계가 V 형태로 매칭(요구↔인수, 시스템설계↔통합, 세부설계↔단위). 검증 활동 강조.  
+   - Spiral: 계획→위험분석→개발→고객평가를 나선형으로 반복. 각 반복마다 위험 분석이 필수. 불확실·고위험 프로젝트 적합.  
+   - Agile: 짧은 반복주기, 지속적 고객 피드백, 변화 수용. ‘각 단계 결과가 완전히 확정된 뒤 진행’이라는 순차적 사고와 반대.  
+   관련 문제:  
+   - 2022년 03월, Question_id: 81  
+   - 2022년 03월, Question_id: 86  
+   - 2022년 04월, Question_id: 92  
+   - 2021년 08월, Question_id: 93  
+   - 2021년 08월, Question_id: 94  
+   - 2021년 03월, Question_id: 84  
+   - 2021년 03월, Question_id: 93  
+---
+4. 소프트웨어 규모·비용·일정 산정
+   - LOC(Line of Code) 기법  
+     · 기능별 낙관(O)·비관(P)·기대(M) 값으로 예측 LOC 산출 후 생산성(LOC/인월)과 곱해 노력 추정.  
+     · 기본 식: 총 LOC ÷ (투입인력 × 기간) = 생산성, 혹은 반대로 기간·인력 결정.  
+   - COCOMO  
+     · Boehm 경험식 기반. 개발유형에 따라 Organic(≤5만 SLOC) / Semi-detached / Embedded 3모드.  
+     · 산출 단위: 인월(man-month). 노력·기간을 계수 × LOC^지수 형태로 계산.  
+   - PERT(Program Evaluation & Review Technique)  
+     · 네트워크 다이어그램으로 작업 선후관계, 임계경로, 여유시간, 자원배치를 시각화.  
+   관련 문제:  
+   - 2022년 04월, Question_id: 94  
+   - 2022년 04월, Question_id: 96  
+   - 2022년 04월, Question_id: 100  
+   - 2021년 05월, Question_id: 87  
+   - 2021년 05월, Question_id: 90  
+   - 2021년 05월, Question_id: 91  
+   - 2021년 05월, Question_id: 98  
+   - 2021년 03월, Question_id: 86  
+   - 2021년 03월, Question_id: 99  
+---
+5. 개발 프레임워크·IoC·컴포넌트 기반
+   - 프레임워크: 공통 구조·기능을 제공하는 ‘반제품’ 소프트웨어. 제어의 역전(IoC)으로 프레임워크가 사용자 코드를 호출하여 흐름 주도.  
+   - 라이브러리: 사용자가 필요 시 호출. 제어권은 호출자에게 있음.  
+   - 장점: 표준 구조, 코드 재사용, 생산성·유지보수성 향상.  
+   - Agile 환경에서 프레임워크 활용 시 반복 배포·테스트 자동화에 유리.  
+   - CBD(Component-Based Development): 검증된 컴포넌트를 조립해 복잡성·공수 감소. 전통적 하향식 ‘분할-정복’과는 개념이 다름.  
+   관련 문제:  
+   - 2022년 04월, Question_id: 85  
+   - 2022년 04월, Question_id: 91  
+   - 2021년 08월, Question_id: 86  
+   - 2021년 03월, Question_id: 97  
+---
+6. 암호학 기초와 키 관리
+   - 대칭키: 동일 키로 암·복호(AES, DES 64-bit 블록). 연산 빠르나 안전한 키 교환 필요.  
+   - 비대칭키: 공개키/개인키 쌍(RSA 등). 키 교환 문제 해결·전자서명 가능. 사용자 n명일 때 2n개의 키 필요.  
+   - 하드웨어 보안: Cloud-HSM은 FIPS 인증 전용 H/W를 클라우드로 제공, 키 생성·저장·운용을 분리해 신뢰성 확보.  
+   - 암호 프로토콜: IPsec – AH(무결성·인증), ESP(기밀성+무결성) / 전송·터널 모드 지원.  
+   - 해시와 Salt: 입력→고정길이 해시값, 역산 불가. Salt 추가로 동일 암호의 해시 중복 방지.  
+   - 스트림 암호는 해시 사용 X, 키스트림 XOR 방식(RC4 등).  
+   관련 문제:  
+   - 2022년 04월, Question_id: 93  
+   - 2022년 04월, Question_id: 86  
+   - 2021년 05월, Question_id: 100  
+   - 2021년 05월, Question_id: 94  
+   - 2021년 05월, Question_id: 89  
+   - 2021년 03월, Question_id: 100  
+   - 2021년 03월, Question_id: 94  
+   - 2021년 03월, Question_id: 88  
+   - 2021년 03월, Question_id: 98  
+   - 2021년 03월, Question_id: 81  
+---
+7. 네트워크·시스템 공격과 대응 기법
+   - DoS/DDoS 유형  
+     · Ping of Death(초과 ICMP 크기)·Ping Flood(과도한 Echo)·Smurf(브로드캐스트 ICMP 반사)·Switch Jamming(MAC 테이블 고갈).  
+   - 악성코드  
+     · Worm(스스로 복제·전파)·Ransomware(암호화 후 금전 요구).  
+   - 침입 탐지·대응  
+     · IDS: 서명 기반(Signature) vs 이상 기반(Anomaly) 구분. Snort는 대표적 NIDS. DMZ에 배치.  
+     · tcp wrapper – 접속 호스트 허용/차단, Tripwire – 파일 무결성, Honeypot – 공격자 유인·행위 분석.  
+     · 세션 하이재킹 징후: 시퀀스 불일치, ACK Storm 등(FTP SYN 탐지는 무관).  
+   - 취약점 진단 도구: nmap – 포트·서비스 스캔.  
+   관련 문제:  
+   - 2022년 04월, Question_id: 82  
+   - 2022년 04월, Question_id: 89  
+   - 2022년 04월, Question_id: 90  
+   - 2022년 03월, Question_id: 83  
+   - 2022년 03월, Question_id: 88  
+   - 2022년 03월, Question_id: 89  
+   - 2021년 08월, Question_id: 81  
+   - 2021년 05월, Question_id: 98  
+   - 2021년 05월, Question_id: 95  
+   - 2021년 03월, Question_id: 82  
+   - 2021년 03월, Question_id: 95  
+---
+8. 가상화·소프트웨어 정의 인프라와 스토리지
+   - SDN(Software Defined Networking): 제어/데이터 플레인 분리, 중앙 컨트롤러가 네트워크를 프로그래밍.  
+   - SDS(Software Defined Storage): 스토리지 기능을 소프트웨어로 추상화·자동화.  
+   - 컨테이너 가상화: Docker – OS 커널 공유, 이미지 기반 배포·확장 용이.  
+   - 클라우드 PaaS: PaaS-TA – 국내 개방형 PaaS, 인프라~운영 한 번에 제공.  
+   - 스토리지 구조  
+     · DAS: 서버에 직접 부착, 고속 I/O·확장성/공유성 제한.  
+     · SAN: 전용 네트워크(Fibre Channel/iSCSI)로 블록 단위 공유, 중앙집중·고성능.  
+   관련 문제:  
+   - 2022년 04월, Question_id: 99  
+   - 2022년 03월, Question_id: 90  
+   - 2022년 03월, Question_id: 84  
+   - 2021년 08월, Question_id: 90  
+   - 2021년 08월, Question_id: 84  
+   - 2021년 05월, Question_id: 81
